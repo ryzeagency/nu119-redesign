@@ -13,31 +13,20 @@
   "sections": {
     "newsletter": {
       "type": "section",
-      "name": "Newsletter",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "space-between",
-        "vertical_alignment": "center",
-        "gap": 32,
-        "padding-block-start": 80,
-        "padding-block-end": 80,
-        "background_color": "{{ settings.color_palette.mint }}"
-      },
       "blocks": {
         "text_700": {
           "type": "text",
+          "name": "Heading",
           "settings": {
             "text": "<h2>Get [XX]% off your first order</h2>",
-            "type_preset": "h2",
-            "width": "100%"
+            "width": "100%",
+            "type_preset": "h2"
           },
-          "name": "Heading",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "email_signup_701": {
           "type": "email-signup",
+          "name": "Email signup",
           "settings": {
             "width": "custom",
             "custom_width": 100,
@@ -53,81 +42,78 @@
             "label": "Sign up",
             "integrated_button": false
           },
-          "name": "Email signup",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
         "text_700",
         "email_signup_701"
-      ]
+      ],
+      "name": "Newsletter",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.mint }}",
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
     },
     "footer": {
       "type": "footer",
-      "name": "t:names.footer",
-      "settings": {
-        "section_width": "page-width",
-        "gap": 32,
-        "background_color": "{{ settings.color_palette.brand }}",
-        "padding-block-start": 64,
-        "padding-block-end": 16
-      },
       "blocks": {
         "menu_702": {
           "type": "menu",
+          "name": "Shop menu",
           "settings": {
             "menu": "main-menu",
             "heading": "Shop",
+            "menu_spacing": 10,
             "heading_preset": "h6",
-            "link_preset": "paragraph",
-            "menu_spacing": 10
+            "link_preset": "paragraph"
           },
-          "name": "Shop menu",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "menu_703": {
           "type": "menu",
+          "name": "Help menu",
           "settings": {
             "menu": "footer",
             "heading": "Help",
+            "menu_spacing": 10,
             "heading_preset": "h6",
-            "link_preset": "paragraph",
-            "menu_spacing": 10
+            "link_preset": "paragraph"
           },
-          "name": "Help menu",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "group_706": {
           "type": "group",
+          "name": "Follow",
           "settings": {
             "content_direction": "column",
             "gap": 10
           },
-          "name": "Follow",
           "blocks": {
             "text_704": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<p>Follow</p>",
                 "type_preset": "h6"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "social_links_705": {
               "type": "social-links",
-              "settings": {
-                "instagram_url": "https://www.instagram.com/nu119.beauty",
-                "tiktok_url": "https://www.tiktok.com/@nu119.beauty",
-                "facebook_url": "https://www.facebook.com/"
-              },
               "name": "Social links",
-              "blocks": {},
-              "block_order": []
+              "settings": {
+                "facebook_url": "https://www.facebook.com/",
+                "instagram_url": "https://www.instagram.com/nu119.beauty",
+                "tiktok_url": "https://www.tiktok.com/@nu119.beauty"
+              },
+              "blocks": {}
             }
           },
           "block_order": [
@@ -140,22 +126,22 @@
         "menu_702",
         "menu_703",
         "group_706"
-      ]
+      ],
+      "name": "t:names.footer",
+      "settings": {
+        "section_width": "page-width",
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.brand }}",
+        "padding-block-start": 64,
+        "padding-block-end": 16
+      }
     },
     "footer_wordmark": {
       "type": "section",
-      "name": "Footer wordmark",
-      "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "gap": 0,
-        "padding-block-start": 16,
-        "padding-block-end": 24,
-        "background_color": "{{ settings.color_palette.brand }}"
-      },
       "blocks": {
         "jumbo_text_707": {
           "type": "jumbo-text",
+          "name": "Wordmark",
           "settings": {
             "text": "nū119",
             "font": "heading",
@@ -164,18 +150,24 @@
             "letter_spacing": "-0.03em",
             "text_color": "{{ settings.color_palette.background }}"
           },
-          "name": "Wordmark",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
         "jumbo_text_707"
-      ]
+      ],
+      "name": "Footer wordmark",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "gap": 0,
+        "background_color": "{{ settings.color_palette.brand }}",
+        "padding-block-start": 16,
+        "padding-block-end": 24
+      }
     },
     "footer_utilities": {
       "type": "footer-utilities",
-      "name": "t:names.utilities",
       "blocks": {
         "footer_copyright": {
           "type": "footer-copyright",
@@ -199,12 +191,13 @@
         "footer_copyright",
         "footer_policy_list"
       ],
+      "name": "t:names.utilities",
       "settings": {
         "section_width": "page-width",
         "gap": 24,
+        "background_color": "{{ settings.color_palette.brand }}",
         "divider_thickness": 1,
         "divider_color": "{{ settings.color_palette.brand_line }}",
-        "background_color": "{{ settings.color_palette.brand }}",
         "padding-block-start": 20,
         "padding-block-end": 32
       }

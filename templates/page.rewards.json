@@ -11,22 +11,15 @@
   "sections": {
     "hero": {
       "type": "section",
-      "name": "Hero",
-      "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "gap": 0,
-        "padding-block-start": 24,
-        "padding-block-end": 40
-      },
       "blocks": {
         "group_015": {
           "type": "group",
+          "name": "Hero panel",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 48,
             "vertical_alignment": "center",
+            "gap": 48,
             "background_color": "{{ settings.color_palette.brand }}",
             "border_radius": 24,
             "padding-block-start": 56,
@@ -34,61 +27,58 @@
             "padding-inline-start": 56,
             "padding-inline-end": 56
           },
-          "name": "Hero panel",
           "blocks": {
             "group_008": {
               "type": "group",
+              "name": "Content",
               "settings": {
                 "content_direction": "column",
                 "gap": 20,
                 "width": "custom",
                 "custom_width": 55
               },
-              "name": "Content",
               "blocks": {
                 "text_001": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Free to join</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.accent_light }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_002": {
                   "type": "text",
+                  "name": "Heading",
                   "settings": {
                     "text": "<h1>nū119 Rewards</h1>",
                     "type_preset": "h1"
                   },
-                  "name": "Heading",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_003": {
                   "type": "text",
+                  "name": "Body",
                   "settings": {
                     "text": "<p>Create your account and get 119 points, enough for $5 off your first order. Then earn 1 point for every $1 you spend.</p>",
-                    "type_preset": "rte",
-                    "max_width": "narrow"
+                    "max_width": "narrow",
+                    "type_preset": "rte"
                   },
-                  "name": "Body",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "group_006": {
                   "type": "group",
+                  "name": "Buttons",
                   "settings": {
                     "content_direction": "row",
                     "vertical_on_mobile": false,
                     "gap": 12
                   },
-                  "name": "Buttons",
                   "blocks": {
                     "button_004": {
                       "type": "button",
+                      "name": "Join now",
                       "settings": {
                         "label": "Join now",
                         "link": "/account/register",
@@ -97,12 +87,11 @@
                         "custom_button_text": "{{ settings.color_palette.brand }}",
                         "custom_button_border": "{{ settings.color_palette.background }}"
                       },
-                      "name": "Join now",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     },
                     "button_005": {
                       "type": "button",
+                      "name": "Sign in",
                       "settings": {
                         "label": "Sign in",
                         "link": "/account/login",
@@ -111,9 +100,7 @@
                         "custom_button_text": "{{ settings.color_palette.background }}",
                         "custom_button_border": "{{ settings.color_palette.background }}"
                       },
-                      "name": "Sign in",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -129,8 +116,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.accent_light }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -143,78 +129,73 @@
             },
             "group_014": {
               "type": "group",
+              "name": "Welcome card",
               "settings": {
                 "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border_radius": 20,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "horizontal_alignment_flex_direction_column": "center"
+                "padding-inline-end": 28
               },
-              "name": "Welcome card",
               "blocks": {
                 "text_009": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Your welcome</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_010": {
                   "type": "text",
+                  "name": "Points",
                   "settings": {
                     "text": "<p>119</p>",
-                    "type_preset": "h1",
                     "width": "100%",
                     "alignment": "center",
+                    "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Points",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_011": {
                   "type": "text",
+                  "name": "Label",
                   "settings": {
                     "text": "<p>points</p>",
-                    "type_preset": "h5",
                     "width": "100%",
-                    "alignment": "center"
+                    "alignment": "center",
+                    "type_preset": "h5"
                   },
-                  "name": "Label",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_012": {
                   "type": "text",
                   "settings": {
                     "text": "<p>100 points = $5 off. You’ll have 19 points left toward your next reward.</p>",
-                    "type_preset": "custom",
-                    "font_size": "0.875rem",
                     "width": "100%",
                     "alignment": "center",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "image_013": {
                   "type": "image",
+                  "name": "Rewards visual",
                   "settings": {
                     "image_ratio": "landscape",
                     "border_radius": 12
                   },
-                  "name": "Rewards visual",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -234,39 +215,38 @@
       },
       "block_order": [
         "group_015"
-      ]
-    },
-    "how": {
-      "type": "section",
-      "name": "How it works",
+      ],
+      "name": "Hero",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "padding-block-start": 80,
-        "padding-block-end": 80
-      },
+        "gap": 0,
+        "padding-block-start": 24,
+        "padding-block-end": 40
+      }
+    },
+    "how": {
+      "type": "section",
       "blocks": {
         "group_017": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_016": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>How it works</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -275,60 +255,57 @@
         },
         "group_030": {
           "type": "group",
+          "name": "Steps",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 20,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 20
           },
-          "name": "Steps",
           "blocks": {
             "group_021": {
               "type": "group",
+              "name": "01 Join",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mist }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "01 Join",
               "blocks": {
                 "text_018": {
                   "type": "text",
+                  "name": "Number",
                   "settings": {
                     "text": "<p>01</p>",
                     "type_preset": "h2",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Number",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_019": {
                   "type": "text",
+                  "name": "Title",
                   "settings": {
                     "text": "<p>Join</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Title",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_020": {
                   "type": "text",
+                  "name": "Text",
                   "settings": {
                     "text": "<p>Create a free nū119 account and get 119 points.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Text",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -339,50 +316,47 @@
             },
             "group_025": {
               "type": "group",
+              "name": "02 Earn",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mist }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "02 Earn",
               "blocks": {
                 "text_022": {
                   "type": "text",
+                  "name": "Number",
                   "settings": {
                     "text": "<p>02</p>",
                     "type_preset": "h2",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Number",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_023": {
                   "type": "text",
+                  "name": "Title",
                   "settings": {
                     "text": "<p>Earn</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Title",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_024": {
                   "type": "text",
+                  "name": "Text",
                   "settings": {
                     "text": "<p>Earn 1 point for every $1 you spend, plus 100 points on your birthday.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Text",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -393,50 +367,47 @@
             },
             "group_029": {
               "type": "group",
+              "name": "03 Redeem",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mist }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "03 Redeem",
               "blocks": {
                 "text_026": {
                   "type": "text",
+                  "name": "Number",
                   "settings": {
                     "text": "<p>03</p>",
                     "type_preset": "h2",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Number",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_027": {
                   "type": "text",
+                  "name": "Title",
                   "settings": {
                     "text": "<p>Redeem</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Title",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_028": {
                   "type": "text",
+                  "name": "Text",
                   "settings": {
                     "text": "<p>Turn points into money off or free products. 100 points = $5 off.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Text",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -456,62 +427,57 @@
       "block_order": [
         "group_017",
         "group_030"
-      ]
+      ],
+      "name": "How it works",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
     },
     "earn": {
       "type": "section",
-      "name": "Ways to earn",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "space-between",
-        "vertical_alignment": "flex-start",
-        "gap": 56,
-        "padding-block-start": 24,
-        "padding-block-end": 80
-      },
       "blocks": {
         "group_034": {
           "type": "group",
+          "name": "Intro",
           "settings": {
             "content_direction": "column",
             "gap": 18,
             "width": "custom",
             "custom_width": 40
           },
-          "name": "Intro",
           "blocks": {
             "text_031": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Ways to earn</h2>",
                 "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_032": {
               "type": "text",
+              "name": "Body",
               "settings": {
                 "text": "<p>Every member earns at the same rate, and your points never expire. Use them soon on something you love.</p>",
                 "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Body",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "button_033": {
               "type": "button",
+              "name": "My points",
               "settings": {
                 "label": "My points",
                 "link": "/account",
                 "style_class": "button-secondary"
               },
-              "name": "My points",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -522,14 +488,15 @@
         },
         "group_052": {
           "type": "group",
+          "name": "Ways to earn",
           "settings": {
             "content_direction": "column",
             "gap": 0
           },
-          "name": "Ways to earn",
           "blocks": {
             "group_039": {
               "type": "group",
+              "name": "Create an account",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
@@ -537,22 +504,21 @@
                 "padding-block-start": 16,
                 "padding-block-end": 16
               },
-              "name": "Create an account",
               "blocks": {
                 "text_035": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>119</p>",
-                    "type_preset": "h3",
                     "width": "100%",
+                    "type_preset": "h3",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "group_038": {
                   "type": "group",
+                  "name": "Detail",
                   "settings": {
                     "content_direction": "column",
                     "gap": 4,
@@ -560,17 +526,15 @@
                     "custom_width": 65,
                     "width_mobile": "fill"
                   },
-                  "name": "Detail",
                   "blocks": {
                     "text_036": {
                       "type": "text",
+                      "name": "Title",
                       "settings": {
                         "text": "<p>Create an account</p>",
                         "type_preset": "h5"
                       },
-                      "name": "Title",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     },
                     "text_037": {
                       "type": "text",
@@ -580,8 +544,7 @@
                         "font_size": "0.875rem",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -601,11 +564,11 @@
                 "thickness": 1,
                 "divider_color": "{{ settings.color_palette.color2 }}"
               },
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "group_045": {
               "type": "group",
+              "name": "Every order",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
@@ -613,22 +576,21 @@
                 "padding-block-start": 16,
                 "padding-block-end": 16
               },
-              "name": "Every order",
               "blocks": {
                 "text_041": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>1 per $1</p>",
-                    "type_preset": "h3",
                     "width": "100%",
+                    "type_preset": "h3",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "group_044": {
                   "type": "group",
+                  "name": "Detail",
                   "settings": {
                     "content_direction": "column",
                     "gap": 4,
@@ -636,17 +598,15 @@
                     "custom_width": 65,
                     "width_mobile": "fill"
                   },
-                  "name": "Detail",
                   "blocks": {
                     "text_042": {
                       "type": "text",
+                      "name": "Title",
                       "settings": {
                         "text": "<p>Every order</p>",
                         "type_preset": "h5"
                       },
-                      "name": "Title",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     },
                     "text_043": {
                       "type": "text",
@@ -656,8 +616,7 @@
                         "font_size": "0.875rem",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -677,11 +636,11 @@
                 "thickness": 1,
                 "divider_color": "{{ settings.color_palette.color2 }}"
               },
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "group_051": {
               "type": "group",
+              "name": "Your birthday",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
@@ -689,22 +648,21 @@
                 "padding-block-start": 16,
                 "padding-block-end": 16
               },
-              "name": "Your birthday",
               "blocks": {
                 "text_047": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>100</p>",
-                    "type_preset": "h3",
                     "width": "100%",
+                    "type_preset": "h3",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "group_050": {
                   "type": "group",
+                  "name": "Detail",
                   "settings": {
                     "content_direction": "column",
                     "gap": 4,
@@ -712,17 +670,15 @@
                     "custom_width": 65,
                     "width_mobile": "fill"
                   },
-                  "name": "Detail",
                   "blocks": {
                     "text_048": {
                       "type": "text",
+                      "name": "Title",
                       "settings": {
                         "text": "<p>Your birthday</p>",
                         "type_preset": "h5"
                       },
-                      "name": "Title",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     },
                     "text_049": {
                       "type": "text",
@@ -732,8 +688,7 @@
                         "font_size": "0.875rem",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -760,54 +715,53 @@
       "block_order": [
         "group_034",
         "group_052"
-      ]
+      ],
+      "name": "Ways to earn",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-start",
+        "gap": 56,
+        "padding-block-start": 24,
+        "padding-block-end": 80
+      }
     },
     "redeem": {
       "type": "section",
-      "name": "Redeem",
-      "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "padding-block-start": 80,
-        "padding-block-end": 80,
-        "background_color": "{{ settings.color_palette.mist }}"
-      },
       "blocks": {
         "group_055": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_053": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Turn points into rewards</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_054": {
               "type": "text",
+              "name": "Subheading",
               "settings": {
                 "text": "<p>Redeem in three steps. The more you save up, the more each point is worth.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center",
                 "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Subheading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -817,61 +771,58 @@
         },
         "group_068": {
           "type": "group",
+          "name": "Rewards",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 20,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 20
           },
-          "name": "Rewards",
           "blocks": {
             "group_059": {
               "type": "group",
+              "name": "$5 off",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
-                "background_color": "{{ settings.color_palette.background }}",
-                "border_radius": 28,
                 "height": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 28,
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "border": "solid",
-                "border_color": "{{ settings.color_palette.color2 }}"
+                "padding-inline-end": 28
               },
-              "name": "$5 off",
               "blocks": {
                 "text_056": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>100 points</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_057": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>$5 off</p>",
                     "type_preset": "h2"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_058": {
                   "type": "text",
+                  "name": "Body",
                   "settings": {
                     "text": "<p>Your welcome points get you here on day one.</p>",
                     "type_preset": "rte"
                   },
-                  "name": "Body",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -882,51 +833,48 @@
             },
             "group_063": {
               "type": "group",
+              "name": "$20 off",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
-                "background_color": "{{ settings.color_palette.background }}",
-                "border_radius": 28,
                 "height": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 28,
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "border": "solid",
-                "border_color": "{{ settings.color_palette.color2 }}"
+                "padding-inline-end": 28
               },
-              "name": "$20 off",
               "blocks": {
                 "text_060": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>300 points</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_061": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>$20 off</p>",
                     "type_preset": "h2"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_062": {
                   "type": "text",
+                  "name": "Body",
                   "settings": {
                     "text": "<p>A bigger saving on your next order.</p>",
                     "type_preset": "rte"
                   },
-                  "name": "Body",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -937,51 +885,48 @@
             },
             "group_067": {
               "type": "group",
+              "name": "$50 off",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
-                "background_color": "{{ settings.color_palette.brand }}",
-                "border_radius": 28,
                 "height": "fill",
+                "background_color": "{{ settings.color_palette.brand }}",
+                "border": "none",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 28,
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "border": "none",
-                "border_color": "{{ settings.color_palette.color2 }}"
+                "padding-inline-end": 28
               },
-              "name": "$50 off",
               "blocks": {
                 "text_064": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>600 points · Best value</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_065": {
                   "type": "text",
+                  "name": "Value",
                   "settings": {
                     "text": "<p>$50 off</p>",
                     "type_preset": "h2"
                   },
-                  "name": "Value",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_066": {
                   "type": "text",
+                  "name": "Body",
                   "settings": {
                     "text": "<p>Or a free 30 mL Platinum Peel + Skin Softening Oil. Add them to your cart and they show as $0 once your reward is applied.</p>",
                     "type_preset": "rte"
                   },
-                  "name": "Body",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1001,67 +946,65 @@
           "type": "text",
           "settings": {
             "text": "<p>[How rewards apply at checkout: code or auto-apply, and any reward expiry. CONFIRM before launch]</p>",
-            "type_preset": "custom",
-            "font_size": "0.875rem",
             "width": "100%",
             "alignment": "center",
+            "type_preset": "custom",
+            "font_size": "0.875rem",
             "text_color": "{{ settings.color_palette.color1 }}"
           },
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
         "group_055",
         "group_068",
         "text_069"
-      ]
-    },
-    "examples": {
-      "type": "section",
-      "name": "What you could earn",
+      ],
+      "name": "Redeem",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
         "gap": 32,
+        "background_color": "{{ settings.color_palette.mist }}",
         "padding-block-start": 80,
         "padding-block-end": 80
-      },
+      }
+    },
+    "examples": {
+      "type": "section",
       "blocks": {
         "group_072": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_070": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>See what you could earn</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_071": {
               "type": "text",
+              "name": "Subheading",
               "settings": {
                 "text": "<p>Your points at each total spend, including your 119 welcome points.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center",
                 "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Subheading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -1071,50 +1014,48 @@
         },
         "group_101": {
           "type": "group",
+          "name": "Examples",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 16,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 16
           },
-          "name": "Examples",
           "blocks": {
             "group_079": {
               "type": "group",
+              "name": "Spend $50",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mint }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Spend $50",
               "blocks": {
                 "text_073": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Spend $50</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_074": {
                   "type": "text",
+                  "name": "Points",
                   "settings": {
                     "text": "<p>169</p>",
                     "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Points",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_075": {
                   "type": "text",
@@ -1124,8 +1065,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "divider_076": {
                   "type": "_divider",
@@ -1133,28 +1073,25 @@
                     "thickness": 1,
                     "divider_color": "{{ settings.color_palette.color2 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_077": {
                   "type": "text",
+                  "name": "Reward",
                   "settings": {
                     "text": "<p><strong>Best reward:</strong> $5 off</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Reward",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_078": {
                   "type": "text",
+                  "name": "Level",
                   "settings": {
                     "text": "<p><strong>Your level:</strong> Insider</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Level",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1168,40 +1105,38 @@
             },
             "group_086": {
               "type": "group",
+              "name": "Spend $119",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mint }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Spend $119",
               "blocks": {
                 "text_080": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Spend $119</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_081": {
                   "type": "text",
+                  "name": "Points",
                   "settings": {
                     "text": "<p>238</p>",
                     "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Points",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_082": {
                   "type": "text",
@@ -1211,8 +1146,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "divider_083": {
                   "type": "_divider",
@@ -1220,28 +1154,25 @@
                     "thickness": 1,
                     "divider_color": "{{ settings.color_palette.color2 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_084": {
                   "type": "text",
+                  "name": "Reward",
                   "settings": {
                     "text": "<p><strong>Best reward:</strong> $5 off</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Reward",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_085": {
                   "type": "text",
+                  "name": "Level",
                   "settings": {
                     "text": "<p><strong>Your level:</strong> The 119 Club</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Level",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1255,40 +1186,38 @@
             },
             "group_093": {
               "type": "group",
+              "name": "Spend $250",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mint }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Spend $250",
               "blocks": {
                 "text_087": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Spend $250</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_088": {
                   "type": "text",
+                  "name": "Points",
                   "settings": {
                     "text": "<p>369</p>",
                     "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Points",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_089": {
                   "type": "text",
@@ -1298,8 +1227,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "divider_090": {
                   "type": "_divider",
@@ -1307,28 +1235,25 @@
                     "thickness": 1,
                     "divider_color": "{{ settings.color_palette.color2 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_091": {
                   "type": "text",
+                  "name": "Reward",
                   "settings": {
                     "text": "<p><strong>Best reward:</strong> $20 off</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Reward",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_092": {
                   "type": "text",
+                  "name": "Level",
                   "settings": {
                     "text": "<p><strong>Your level:</strong> Radiance</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Level",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1342,40 +1267,38 @@
             },
             "group_100": {
               "type": "group",
+              "name": "Spend $500",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mint }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Spend $500",
               "blocks": {
                 "text_094": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Spend $500</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_095": {
                   "type": "text",
+                  "name": "Points",
                   "settings": {
                     "text": "<p>619</p>",
                     "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Points",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_096": {
                   "type": "text",
@@ -1385,8 +1308,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "divider_097": {
                   "type": "_divider",
@@ -1394,28 +1316,25 @@
                     "thickness": 1,
                     "divider_color": "{{ settings.color_palette.color2 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_098": {
                   "type": "text",
+                  "name": "Reward",
                   "settings": {
                     "text": "<p><strong>Best reward:</strong> $50 off, or a free 30 mL Platinum Peel + Skin Softening Oil</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Reward",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_099": {
                   "type": "text",
+                  "name": "Level",
                   "settings": {
                     "text": "<p><strong>Your level:</strong> Luxe</p>",
                     "type_preset": "paragraph"
                   },
-                  "name": "Level",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1439,62 +1358,59 @@
       "block_order": [
         "group_072",
         "group_101"
-      ]
-    },
-    "tiers": {
-      "type": "section",
-      "name": "Levels",
+      ],
+      "name": "What you could earn",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
         "gap": 32,
-        "padding-block-start": 0,
+        "padding-block-start": 80,
         "padding-block-end": 80
-      },
+      }
+    },
+    "tiers": {
+      "type": "section",
       "blocks": {
         "custom_liquid_102": {
           "type": "custom-liquid",
+          "name": "Anchor #tiers",
           "settings": {
             "custom_liquid": "<div id=\"tiers\" style=\"scroll-margin-top:120px;height:0;margin-block-end:-32px\"></div>"
           },
-          "name": "Anchor #tiers",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "group_105": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_103": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Your levels</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_104": {
               "type": "text",
+              "name": "Subheading",
               "settings": {
                 "text": "<p>Reach new levels as you shop to unlock extra perks. Every level earns 1 point per $1.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center",
                 "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Subheading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -1504,59 +1420,56 @@
         },
         "group_122": {
           "type": "group",
+          "name": "Levels",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 16,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 16
           },
-          "name": "Levels",
           "blocks": {
             "group_109": {
               "type": "group",
+              "name": "Insider",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mist }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Insider",
               "blocks": {
                 "text_106": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>When you join</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_107": {
                   "type": "text",
+                  "name": "Level name",
                   "settings": {
                     "text": "<p>Insider</p>",
                     "type_preset": "h3"
                   },
-                  "name": "Level name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_108": {
                   "type": "text",
+                  "name": "Perks",
                   "settings": {
                     "text": "<ul><li>119 welcome points</li><li>1 point for every $1</li><li>100 birthday points</li></ul>",
                     "type_preset": "rte"
                   },
-                  "name": "Perks",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1567,49 +1480,46 @@
             },
             "group_113": {
               "type": "group",
+              "name": "The 119 Club",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mist }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "The 119 Club",
               "blocks": {
                 "text_110": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>$119 spent</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_111": {
                   "type": "text",
+                  "name": "Level name",
                   "settings": {
                     "text": "<p>The 119 Club</p>",
                     "type_preset": "h3"
                   },
-                  "name": "Level name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_112": {
                   "type": "text",
+                  "name": "Perks",
                   "settings": {
                     "text": "<ul><li>Everything in Insider</li><li>25% off [terms to confirm]</li></ul>",
                     "type_preset": "rte"
                   },
-                  "name": "Perks",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1620,49 +1530,46 @@
             },
             "group_117": {
               "type": "group",
+              "name": "Radiance",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.mint }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Radiance",
               "blocks": {
                 "text_114": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>$250 spent</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_115": {
                   "type": "text",
+                  "name": "Level name",
                   "settings": {
                     "text": "<p>Radiance</p>",
                     "type_preset": "h3"
                   },
-                  "name": "Level name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_116": {
                   "type": "text",
+                  "name": "Perks",
                   "settings": {
                     "text": "<ul><li>Everything in The 119 Club</li><li>Free shipping on every order</li><li>Early access to launches</li></ul>",
                     "type_preset": "rte"
                   },
-                  "name": "Perks",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1673,49 +1580,46 @@
             },
             "group_121": {
               "type": "group",
+              "name": "Luxe",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.brand }}",
                 "border_radius": 28,
-                "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
                 "padding-inline-end": 28
               },
-              "name": "Luxe",
               "blocks": {
                 "text_118": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>$500 spent</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.accent_light }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_119": {
                   "type": "text",
+                  "name": "Level name",
                   "settings": {
                     "text": "<p>Luxe</p>",
                     "type_preset": "h3"
                   },
-                  "name": "Level name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_120": {
                   "type": "text",
+                  "name": "Perks",
                   "settings": {
                     "text": "<ul><li>Free shipping on every order</li><li>First access to sales and launches</li><li>A yearly gift [to be defined]</li><li>VIP days</li></ul>",
                     "type_preset": "rte"
                   },
-                  "name": "Perks",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1736,14 +1640,13 @@
           "type": "text",
           "settings": {
             "text": "<p>Already a customer? We’ll place you in your level based on what you’ve spent with us.</p>",
-            "type_preset": "custom",
-            "font_size": "0.875rem",
             "width": "100%",
             "alignment": "center",
+            "type_preset": "custom",
+            "font_size": "0.875rem",
             "text_color": "{{ settings.color_palette.color1 }}"
           },
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
@@ -1751,40 +1654,38 @@
         "group_105",
         "group_122",
         "text_123"
-      ]
-    },
-    "faq": {
-      "type": "section",
-      "name": "FAQ",
+      ],
+      "name": "Levels",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
-        "gap": 28,
-        "padding-block-start": 80,
-        "padding-block-end": 80,
-        "background_color": "{{ settings.color_palette.mist }}"
-      },
+        "gap": 32,
+        "padding-block-start": 0,
+        "padding-block-end": 80
+      }
+    },
+    "faq": {
+      "type": "section",
       "blocks": {
         "group_125": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_124": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Rewards questions</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -1793,42 +1694,41 @@
         },
         "group_141": {
           "type": "group",
+          "name": "FAQ column",
           "settings": {
             "content_direction": "column",
             "width": "custom",
             "custom_width": 64,
             "width_mobile": "fill"
           },
-          "name": "FAQ column",
           "blocks": {
             "accordion_140": {
               "type": "accordion",
+              "name": "FAQ",
               "settings": {
                 "icon": "plus",
                 "dividers": true,
                 "divider_color": "{{ settings.color_palette.color2 }}",
                 "type_preset": "h5"
               },
-              "name": "FAQ",
               "blocks": {
                 "accordion_row_127": {
                   "type": "_accordion-row",
+                  "name": "How do I join?",
                   "settings": {
                     "heading": "How do I join?",
                     "open_by_default": true
                   },
-                  "name": "How do I join?",
                   "blocks": {
                     "text_126": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>Create a free nū119 account and we’ll add 119 points right away. Signing up for emails alone doesn’t add points, so be sure to finish creating your account.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1837,22 +1737,21 @@
                 },
                 "accordion_row_129": {
                   "type": "_accordion-row",
+                  "name": "Do my points expire?",
                   "settings": {
                     "heading": "Do my points expire?",
                     "open_by_default": false
                   },
-                  "name": "Do my points expire?",
                   "blocks": {
                     "text_128": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>No. Your points never expire, so save them up or use them soon on something you love.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1861,22 +1760,21 @@
                 },
                 "accordion_row_131": {
                   "type": "_accordion-row",
+                  "name": "Where can I see my points?",
                   "settings": {
                     "heading": "Where can I see my points?",
                     "open_by_default": false
                   },
-                  "name": "Where can I see my points?",
                   "blocks": {
                     "text_130": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>Open your Rewards panel on the site, or check any of our points emails. Your balance is shown in both.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1885,22 +1783,21 @@
                 },
                 "accordion_row_133": {
                   "type": "_accordion-row",
+                  "name": "How does the $5.95 welcome code work?",
                   "settings": {
                     "heading": "How does the $5.95 welcome code work?",
                     "open_by_default": false
                   },
-                  "name": "How does the $5.95 welcome code work?",
                   "blocks": {
                     "text_132": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>New members get a $5.95 welcome code, good for 30 days. Your $5.95 welcome code can’t be combined with other discounts, including affiliate offers.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1909,22 +1806,21 @@
                 },
                 "accordion_row_135": {
                   "type": "_accordion-row",
+                  "name": "Do higher levels earn points faster?",
                   "settings": {
                     "heading": "Do higher levels earn points faster?",
                     "open_by_default": false
                   },
-                  "name": "Do higher levels earn points faster?",
                   "blocks": {
                     "text_134": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>Every member earns 1 point for every $1, at every level. Higher levels unlock extra perks like free shipping and early access.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1933,22 +1829,21 @@
                 },
                 "accordion_row_137": {
                   "type": "_accordion-row",
+                  "name": "How do I get birthday points?",
                   "settings": {
                     "heading": "How do I get birthday points?",
                     "open_by_default": false
                   },
-                  "name": "How do I get birthday points?",
                   "blocks": {
                     "text_136": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>Add your birthday in your Rewards panel and we’ll add 100 points once a year.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1957,22 +1852,21 @@
                 },
                 "accordion_row_139": {
                   "type": "_accordion-row",
+                  "name": "What happens to points if I return somet",
                   "settings": {
                     "heading": "What happens to points if I return something?",
                     "open_by_default": false
                   },
-                  "name": "What happens to points if I return somet",
                   "blocks": {
                     "text_138": {
                       "type": "text",
+                      "name": "Answer",
                       "settings": {
                         "text": "<p>[PENDING REFUND TEST — points earned on returned items are reversed]</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -1999,25 +1893,27 @@
       "block_order": [
         "group_125",
         "group_141"
-      ]
-    },
-    "join": {
-      "type": "section",
-      "name": "Join",
+      ],
+      "name": "FAQ",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
-        "gap": 0,
+        "gap": 28,
+        "background_color": "{{ settings.color_palette.mist }}",
         "padding-block-start": 80,
         "padding-block-end": 80
-      },
+      }
+    },
+    "join": {
+      "type": "section",
       "blocks": {
         "group_148": {
           "type": "group",
+          "name": "Join panel",
           "settings": {
             "content_direction": "column",
-            "gap": 18,
             "horizontal_alignment_flex_direction_column": "center",
+            "gap": 18,
             "background_color": "{{ settings.color_palette.brand }}",
             "border_radius": 24,
             "padding-block-start": 64,
@@ -2025,43 +1921,41 @@
             "padding-inline-start": 32,
             "padding-inline-end": 32
           },
-          "name": "Join panel",
           "blocks": {
             "text_142": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Start with 119 points</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_143": {
               "type": "text",
               "settings": {
                 "text": "<p>Enough for $5 off your first order. Free to join.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "rte"
               },
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "group_146": {
               "type": "group",
+              "name": "Buttons",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
-                "gap": 12,
-                "horizontal_alignment": "center"
+                "horizontal_alignment": "center",
+                "gap": 12
               },
-              "name": "Buttons",
               "blocks": {
                 "button_144": {
                   "type": "button",
+                  "name": "Join now",
                   "settings": {
                     "label": "Join now",
                     "link": "/account/register",
@@ -2070,12 +1964,11 @@
                     "custom_button_text": "{{ settings.color_palette.brand }}",
                     "custom_button_border": "{{ settings.color_palette.background }}"
                   },
-                  "name": "Join now",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "button_145": {
                   "type": "button",
+                  "name": "Sign in",
                   "settings": {
                     "label": "Sign in",
                     "link": "/account/login",
@@ -2084,9 +1977,7 @@
                     "custom_button_text": "{{ settings.color_palette.background }}",
                     "custom_button_border": "{{ settings.color_palette.background }}"
                   },
-                  "name": "Sign in",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -2096,15 +1987,14 @@
             },
             "button_147": {
               "type": "button",
+              "name": "nū119 Rewards Terms & Conditions",
               "settings": {
                 "label": "nū119 Rewards Terms & Conditions",
                 "link": "shopify://pages/rewards-terms",
                 "style_class": "button-unstyled",
                 "link_text_color": "{{ settings.color_palette.accent_light }}"
               },
-              "name": "nū119 Rewards Terms & Conditions",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -2117,7 +2007,15 @@
       },
       "block_order": [
         "group_148"
-      ]
+      ],
+      "name": "Join",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
     }
   },
   "order": [

@@ -11,91 +11,75 @@
   "sections": {
     "hero": {
       "type": "section",
-      "name": "Hero",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "space-between",
-        "vertical_alignment": "center",
-        "gap": 48,
-        "padding-block-start": 64,
-        "padding-block-end": 64,
-        "background_color": "{{ settings.color_palette.mint }}"
-      },
       "blocks": {
         "group_010": {
           "type": "group",
+          "name": "Content",
           "settings": {
             "content_direction": "column",
             "gap": 22,
             "width": "custom",
             "custom_width": 46
           },
-          "name": "Content",
           "blocks": {
             "text_001": {
               "type": "text",
+              "name": "Eyebrow",
               "settings": {
                 "text": "<p>The nū119 community</p>",
                 "type_preset": "h6",
                 "text_color": "{{ settings.color_palette.brand }}"
               },
-              "name": "Eyebrow",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_002": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h1>Real feet.<br>Real results.</h1>",
                 "type_preset": "h1"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_003": {
               "type": "text",
+              "name": "Body",
               "settings": {
                 "text": "<p>See how our community gets soft, smooth feet at home, then show us your own glow-up.</p>",
-                "type_preset": "rte",
                 "max_width": "narrow",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Body",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "group_006": {
               "type": "group",
+              "name": "Buttons",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
                 "gap": 12
               },
-              "name": "Buttons",
               "blocks": {
                 "button_004": {
                   "type": "button",
+                  "name": "Share your story",
                   "settings": {
                     "label": "Share your story",
                     "link": "#share",
                     "style_class": "button"
                   },
-                  "name": "Share your story",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "button_005": {
                   "type": "button",
+                  "name": "Read reviews",
                   "settings": {
                     "label": "Read reviews",
                     "link": "#reviews",
                     "style_class": "button-secondary"
                   },
-                  "name": "Read reviews",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -105,35 +89,33 @@
             },
             "group_009": {
               "type": "group",
+              "name": "Rating",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
-                "gap": 8,
-                "horizontal_alignment": "flex-start"
+                "horizontal_alignment": "flex-start",
+                "gap": 8
               },
-              "name": "Rating",
               "blocks": {
                 "text_007": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_008": {
                   "type": "text",
+                  "name": "Rating text",
                   "settings": {
                     "text": "<p><strong>[4.X]</strong> average rating</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Rating text",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -152,50 +134,47 @@
         },
         "group_015": {
           "type": "group",
+          "name": "Photos",
           "settings": {
             "content_direction": "column",
             "gap": 12
           },
-          "name": "Photos",
           "blocks": {
             "image_011": {
               "type": "image",
+              "name": "Before / after photo",
               "settings": {
                 "image_ratio": "landscape",
                 "border_radius": 20
               },
-              "name": "Before / after photo",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "group_014": {
               "type": "group",
+              "name": "Photo pair",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": false,
                 "gap": 12
               },
-              "name": "Photo pair",
               "blocks": {
                 "image_012": {
                   "type": "image",
+                  "name": "Customer photo 1",
                   "settings": {
                     "image_ratio": "square",
                     "border_radius": 16
                   },
-                  "name": "Customer photo 1",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "image_013": {
                   "type": "image",
+                  "name": "Customer photo 2",
                   "settings": {
                     "image_ratio": "square",
                     "border_radius": 16
                   },
-                  "name": "Customer photo 2",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -213,122 +192,116 @@
       "block_order": [
         "group_010",
         "group_015"
-      ]
+      ],
+      "name": "Hero",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 48,
+        "background_color": "{{ settings.color_palette.mint }}",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
     },
     "tags": {
       "type": "marquee",
-      "name": "Hashtag marquee",
-      "settings": {
-        "background_color": "{{ settings.color_palette.brand }}",
-        "gap_between_elements": 28,
-        "padding-block-start": 18,
-        "padding-block-end": 18
-      },
       "blocks": {
         "text_016": {
           "type": "text",
+          "name": "#nu119glowup",
           "settings": {
             "text": "<p>#nu119glowup</p>",
             "type_preset": "h4"
           },
-          "name": "#nu119glowup",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "icon_017": {
           "type": "icon",
+          "name": "Icon: heart",
           "settings": {
             "icon": "heart",
-            "icon_color": "{{ settings.color_palette.accent_light }}",
-            "width": 20
+            "width": 20,
+            "icon_color": "{{ settings.color_palette.accent_light }}"
           },
-          "name": "Icon: heart",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "text_018": {
           "type": "text",
+          "name": "Real feet",
           "settings": {
             "text": "<p>Real feet</p>",
             "type_preset": "h4"
           },
-          "name": "Real feet",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "icon_019": {
           "type": "icon",
+          "name": "Icon: heart",
           "settings": {
             "icon": "heart",
-            "icon_color": "{{ settings.color_palette.accent_light }}",
-            "width": 20
+            "width": 20,
+            "icon_color": "{{ settings.color_palette.accent_light }}"
           },
-          "name": "Icon: heart",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "text_020": {
           "type": "text",
+          "name": "Real results",
           "settings": {
             "text": "<p>Real results</p>",
             "type_preset": "h4"
           },
-          "name": "Real results",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "icon_021": {
           "type": "icon",
+          "name": "Icon: heart",
           "settings": {
             "icon": "heart",
-            "icon_color": "{{ settings.color_palette.accent_light }}",
-            "width": 20
+            "width": 20,
+            "icon_color": "{{ settings.color_palette.accent_light }}"
           },
-          "name": "Icon: heart",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "text_022": {
           "type": "text",
+          "name": "Tag @nu119.beauty",
           "settings": {
             "text": "<p>Tag @nu119.beauty</p>",
             "type_preset": "h4"
           },
-          "name": "Tag @nu119.beauty",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "icon_023": {
           "type": "icon",
+          "name": "Icon: heart",
           "settings": {
             "icon": "heart",
-            "icon_color": "{{ settings.color_palette.accent_light }}",
-            "width": 20
+            "width": 20,
+            "icon_color": "{{ settings.color_palette.accent_light }}"
           },
-          "name": "Icon: heart",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "text_024": {
           "type": "text",
+          "name": "Soft feet club",
           "settings": {
             "text": "<p>Soft feet club</p>",
             "type_preset": "h4"
           },
-          "name": "Soft feet club",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "icon_025": {
           "type": "icon",
+          "name": "Icon: heart",
           "settings": {
             "icon": "heart",
-            "icon_color": "{{ settings.color_palette.accent_light }}",
-            "width": 20
+            "width": 20,
+            "icon_color": "{{ settings.color_palette.accent_light }}"
           },
-          "name": "Icon: heart",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
@@ -342,64 +315,60 @@
         "icon_023",
         "text_024",
         "icon_025"
-      ]
+      ],
+      "name": "Hashtag marquee",
+      "settings": {
+        "background_color": "{{ settings.color_palette.brand }}",
+        "padding-block-start": 18,
+        "padding-block-end": 18,
+        "gap_between_elements": 28
+      }
     },
     "videos": {
       "type": "section",
-      "name": "Watch it work",
-      "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "padding-block-start": 80,
-        "padding-block-end": 80
-      },
       "blocks": {
         "group_029": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_026": {
               "type": "text",
+              "name": "Eyebrow",
               "settings": {
                 "text": "<p>nū119 in action</p>",
                 "type_preset": "h6",
                 "text_color": "{{ settings.color_palette.brand }}"
               },
-              "name": "Eyebrow",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_027": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Watch it work</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_028": {
               "type": "text",
+              "name": "Subheading",
               "settings": {
                 "text": "<p>Real routines from real customers and creators.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center",
                 "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Subheading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -410,43 +379,41 @@
         },
         "group_055": {
           "type": "group",
+          "name": "Creator videos",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 16,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 16
           },
-          "name": "Creator videos",
           "blocks": {
             "group_034": {
               "type": "group",
+              "name": "Before and After",
               "settings": {
                 "content_direction": "column",
                 "gap": 6
               },
-              "name": "Before and After",
               "blocks": {
                 "video_030": {
                   "type": "video",
+                  "name": "Video: Before and After",
                   "settings": {
                     "source": "uploaded",
                     "video_autoplay": false,
                     "video_loop": true,
                     "border_radius": 16
                   },
-                  "name": "Video: Before and After",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_031": {
                   "type": "text",
+                  "name": "Name",
                   "settings": {
                     "text": "<p>Before and After</p>",
                     "type_preset": "h5"
                   },
-                  "name": "Name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_032": {
                   "type": "text",
@@ -456,8 +423,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_033": {
                   "type": "text",
@@ -467,8 +433,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -480,33 +445,31 @@
             },
             "group_039": {
               "type": "group",
+              "name": "Jamie Villamor",
               "settings": {
                 "content_direction": "column",
                 "gap": 6
               },
-              "name": "Jamie Villamor",
               "blocks": {
                 "video_035": {
                   "type": "video",
+                  "name": "Video: Jamie Villamor",
                   "settings": {
                     "source": "uploaded",
                     "video_autoplay": false,
                     "video_loop": true,
                     "border_radius": 16
                   },
-                  "name": "Video: Jamie Villamor",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_036": {
                   "type": "text",
+                  "name": "Name",
                   "settings": {
                     "text": "<p>Jamie Villamor</p>",
                     "type_preset": "h5"
                   },
-                  "name": "Name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_037": {
                   "type": "text",
@@ -516,8 +479,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_038": {
                   "type": "text",
@@ -527,8 +489,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -540,33 +501,31 @@
             },
             "group_044": {
               "type": "group",
+              "name": "Amber Nicole Miller",
               "settings": {
                 "content_direction": "column",
                 "gap": 6
               },
-              "name": "Amber Nicole Miller",
               "blocks": {
                 "video_040": {
                   "type": "video",
+                  "name": "Video: Amber Nicole Miller",
                   "settings": {
                     "source": "uploaded",
                     "video_autoplay": false,
                     "video_loop": true,
                     "border_radius": 16
                   },
-                  "name": "Video: Amber Nicole Miller",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_041": {
                   "type": "text",
+                  "name": "Name",
                   "settings": {
                     "text": "<p>Amber Nicole Miller</p>",
                     "type_preset": "h5"
                   },
-                  "name": "Name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_042": {
                   "type": "text",
@@ -576,8 +535,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_043": {
                   "type": "text",
@@ -587,8 +545,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -600,33 +557,31 @@
             },
             "group_049": {
               "type": "group",
+              "name": "Harmony Swank",
               "settings": {
                 "content_direction": "column",
                 "gap": 6
               },
-              "name": "Harmony Swank",
               "blocks": {
                 "video_045": {
                   "type": "video",
+                  "name": "Video: Harmony Swank",
                   "settings": {
                     "source": "uploaded",
                     "video_autoplay": false,
                     "video_loop": true,
                     "border_radius": 16
                   },
-                  "name": "Video: Harmony Swank",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_046": {
                   "type": "text",
+                  "name": "Name",
                   "settings": {
                     "text": "<p>Harmony Swank</p>",
                     "type_preset": "h5"
                   },
-                  "name": "Name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_047": {
                   "type": "text",
@@ -636,8 +591,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_048": {
                   "type": "text",
@@ -647,8 +601,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -660,33 +613,31 @@
             },
             "group_054": {
               "type": "group",
+              "name": "CC Mason",
               "settings": {
                 "content_direction": "column",
                 "gap": 6
               },
-              "name": "CC Mason",
               "blocks": {
                 "video_050": {
                   "type": "video",
+                  "name": "Video: CC Mason",
                   "settings": {
                     "source": "uploaded",
                     "video_autoplay": false,
                     "video_loop": true,
                     "border_radius": 16
                   },
-                  "name": "Video: CC Mason",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_051": {
                   "type": "text",
+                  "name": "Name",
                   "settings": {
                     "text": "<p>CC Mason</p>",
                     "type_preset": "h5"
                   },
-                  "name": "Name",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_052": {
                   "type": "text",
@@ -696,8 +647,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_053": {
                   "type": "text",
@@ -707,8 +657,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -729,74 +678,69 @@
         },
         "button_056": {
           "type": "button",
+          "name": "Follow @nu119.beauty",
           "settings": {
             "label": "Follow @nu119.beauty",
             "link": "https://www.instagram.com/nu119.beauty",
             "style_class": "button-secondary"
           },
-          "name": "Follow @nu119.beauty",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
         "group_029",
         "group_055",
         "button_056"
-      ]
-    },
-    "reviews": {
-      "type": "section",
-      "name": "Reviews",
+      ],
+      "name": "Watch it work",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
         "gap": 32,
         "padding-block-start": 80,
-        "padding-block-end": 80,
-        "background_color": "{{ settings.color_palette.mist }}"
-      },
+        "padding-block-end": 80
+      }
+    },
+    "reviews": {
+      "type": "section",
       "blocks": {
         "custom_liquid_057": {
           "type": "custom-liquid",
+          "name": "Anchor #reviews",
           "settings": {
             "custom_liquid": "<div id=\"reviews\" style=\"scroll-margin-top:120px;height:0;margin-block-end:-32px\"></div>"
           },
-          "name": "Anchor #reviews",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "group_060": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_058": {
               "type": "text",
+              "name": "Eyebrow",
               "settings": {
                 "text": "<p>Reviews</p>",
                 "type_preset": "h6",
                 "text_color": "{{ settings.color_palette.brand }}"
               },
-              "name": "Eyebrow",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_059": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Our customers say it best</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -806,44 +750,42 @@
         },
         "group_069": {
           "type": "group",
+          "name": "Review header",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 32,
-            "vertical_alignment": "center"
+            "vertical_alignment": "center",
+            "gap": 32
           },
-          "name": "Review header",
           "blocks": {
             "group_064": {
               "type": "group",
+              "name": "Featured quote",
               "settings": {
                 "content_direction": "column",
                 "gap": 14,
                 "width": "custom",
                 "custom_width": 60
               },
-              "name": "Featured quote",
               "blocks": {
                 "text_061": {
                   "type": "text",
+                  "name": "Pull quote",
                   "settings": {
                     "text": "<p>“It takes 5 minutes a week and such a difference.”</p>",
                     "type_preset": "h2"
                   },
-                  "name": "Pull quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_062": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_063": {
                   "type": "text",
@@ -853,8 +795,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -865,60 +806,57 @@
             },
             "group_068": {
               "type": "group",
+              "name": "Rating summary",
               "settings": {
                 "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 12,
-                "background_color": "{{ settings.color_palette.background }}",
-                "border_radius": 28,
                 "height": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 28,
                 "padding-block-start": 28,
                 "padding-block-end": 28,
                 "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "border": "solid",
-                "border_color": "{{ settings.color_palette.color2 }}",
-                "horizontal_alignment_flex_direction_column": "center"
+                "padding-inline-end": 28
               },
-              "name": "Rating summary",
               "blocks": {
                 "text_065": {
                   "type": "text",
+                  "name": "Average",
                   "settings": {
                     "text": "<p>[4.X]</p>",
-                    "type_preset": "h1",
                     "width": "100%",
                     "alignment": "center",
+                    "type_preset": "h1",
                     "text_color": "{{ settings.color_palette.brand }}"
                   },
-                  "name": "Average",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_066": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
-                    "type_preset": "h4",
                     "width": "100%",
                     "alignment": "center",
+                    "type_preset": "h4",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_067": {
                   "type": "text",
                   "settings": {
                     "text": "<p>Based on [X,XXX] verified reviews</p>",
-                    "type_preset": "custom",
-                    "font_size": "0.875rem",
                     "width": "100%",
                     "alignment": "center",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -935,85 +873,80 @@
         },
         "group_106": {
           "type": "group",
+          "name": "Reviews row 1",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 20,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 20
           },
-          "name": "Reviews row 1",
           "blocks": {
             "group_075": {
               "type": "group",
+              "name": "Review: Jennifer A.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Jennifer A.",
               "blocks": {
                 "text_070": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_071": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Results</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_072": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Amazing!!!!</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_073": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“Just for clarification, this is my husband’s foot LOL! We both were amazed this product worked so well! A must for everyone’s pedi basket!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_074": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Jennifer A.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1026,75 +959,70 @@
             },
             "group_081": {
               "type": "group",
+              "name": "Review: Tracy T.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Tracy T.",
               "blocks": {
                 "text_076": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_077": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Easy to use</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_078": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Easy to use</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_079": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“This is the easiest product to use that keeps your feet looking healthy. It takes 5 minutes a week and such a difference. It’s a must for sandal weather.”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_080": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Tracy T.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1107,75 +1035,70 @@
             },
             "group_087": {
               "type": "group",
+              "name": "Review: Suzanne H.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Suzanne H.",
               "blocks": {
                 "text_082": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_083": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Calluses</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_084": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Worth the investment</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_085": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“Heard about it on YouTube, didn’t really think it would do anything to improve the ugly callouses I get on the outer side of my big toes. But it sure did, and on the very first treatment. Worth the investment!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_086": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Suzanne H.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1195,85 +1118,80 @@
         },
         "group_107": {
           "type": "group",
+          "name": "Reviews row 2",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 20,
-            "vertical_alignment": "flex-start"
+            "vertical_alignment": "flex-start",
+            "gap": 20
           },
-          "name": "Reviews row 2",
           "blocks": {
             "group_093": {
               "type": "group",
+              "name": "Review: Talley A.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Talley A.",
               "blocks": {
                 "text_088": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_089": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Results</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_090": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Will never be without it</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_091": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“I love this product and will always make sure I have it available. It does everything it says it will do! Will never be without it!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_092": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Talley A.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1286,75 +1204,70 @@
             },
             "group_099": {
               "type": "group",
+              "name": "Review: Heather P.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Heather P.",
               "blocks": {
                 "text_094": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_095": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Dry skin</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_096": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Finally a flip-flop girl</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_097": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“I have always been embarrassed of my feet. They get so dry when I wear open-toed shoes. Since I’ve been using nū119, I finally have turned into one of those flip-flop girls!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_098": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Heather P.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1367,75 +1280,70 @@
             },
             "group_105": {
               "type": "group",
+              "name": "Review: Parika G.",
               "settings": {
                 "content_direction": "column",
                 "gap": 12,
+                "height": "fill",
                 "background_color": "{{ settings.color_palette.background }}",
                 "border": "solid",
                 "border_color": "{{ settings.color_palette.color2 }}",
                 "border_radius": 16,
-                "height": "fill",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review: Parika G.",
               "blocks": {
                 "text_100": {
                   "type": "text",
+                  "name": "Stars",
                   "settings": {
                     "text": "<p>★★★★★</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.star }}"
                   },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_101": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Easy to use</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_102": {
                   "type": "text",
+                  "name": "Headline",
                   "settings": {
                     "text": "<p>Saved my feet</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Headline",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_103": {
                   "type": "text",
+                  "name": "Quote",
                   "settings": {
                     "text": "<p>“As a mom, I don’t have time for monthly pedicures. Since finding Platinum Peel, I feel like it has saved my feet! It is the best home pedicure I have found. Thank you!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Quote",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_104": {
                   "type": "text",
+                  "name": "Author",
                   "settings": {
                     "text": "<p><strong>Parika G.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "name": "Author",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1455,14 +1363,13 @@
         },
         "button_108": {
           "type": "button",
+          "name": "See more reviews",
           "settings": {
             "label": "See more reviews",
             "link": "#reviews",
             "style_class": "button-secondary"
           },
-          "name": "See more reviews",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
@@ -1472,35 +1379,36 @@
         "group_106",
         "group_107",
         "button_108"
-      ]
-    },
-    "share": {
-      "type": "section",
-      "name": "Share your story",
+      ],
+      "name": "Reviews",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
-        "gap": 0,
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.mist }}",
         "padding-block-start": 80,
         "padding-block-end": 80
-      },
+      }
+    },
+    "share": {
+      "type": "section",
       "blocks": {
         "custom_liquid_109": {
           "type": "custom-liquid",
+          "name": "Anchor #share",
           "settings": {
             "custom_liquid": "<div id=\"share\" style=\"scroll-margin-top:120px;height:0\"></div>"
           },
-          "name": "Anchor #share",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         },
         "group_130": {
           "type": "group",
+          "name": "Share panel",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "gap": 48,
             "vertical_alignment": "center",
+            "gap": 48,
             "background_color": "{{ settings.color_palette.brand }}",
             "border_radius": 24,
             "padding-block-start": 56,
@@ -1508,76 +1416,71 @@
             "padding-inline-start": 48,
             "padding-inline-end": 48
           },
-          "name": "Share panel",
           "blocks": {
             "group_124": {
               "type": "group",
+              "name": "Intro",
               "settings": {
                 "content_direction": "column",
                 "gap": 18,
                 "width": "custom",
                 "custom_width": 45
               },
-              "name": "Intro",
               "blocks": {
                 "text_110": {
                   "type": "text",
+                  "name": "Eyebrow",
                   "settings": {
                     "text": "<p>Share your story</p>",
                     "type_preset": "h6",
                     "text_color": "{{ settings.color_palette.accent_light }}"
                   },
-                  "name": "Eyebrow",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_111": {
                   "type": "text",
+                  "name": "Heading",
                   "settings": {
                     "text": "<h2>Show us your nū119 glow-up</h2>",
                     "type_preset": "h2"
                   },
-                  "name": "Heading",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_112": {
                   "type": "text",
+                  "name": "Body",
                   "settings": {
                     "text": "<p>Send us your review, photos or video. Your story could be featured on our site and socials.</p>",
                     "type_preset": "rte"
                   },
-                  "name": "Body",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "group_122": {
                   "type": "group",
+                  "name": "Steps",
                   "settings": {
                     "content_direction": "column",
                     "gap": 12
                   },
-                  "name": "Steps",
                   "blocks": {
                     "group_115": {
                       "type": "group",
+                      "name": "1 · Tell us how Platinum Peel worked for",
                       "settings": {
                         "content_direction": "row",
                         "vertical_on_mobile": false,
                         "gap": 10
                       },
-                      "name": "1 · Tell us how Platinum Peel worked for",
                       "blocks": {
                         "icon_113": {
                           "type": "icon",
+                          "name": "Icon: check_box",
                           "settings": {
                             "icon": "check_box",
-                            "icon_color": "{{ settings.color_palette.background }}",
-                            "width": 20
+                            "width": 20,
+                            "icon_color": "{{ settings.color_palette.background }}"
                           },
-                          "name": "Icon: check_box",
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         },
                         "text_114": {
                           "type": "text",
@@ -1585,8 +1488,7 @@
                             "text": "<p>1 · Tell us how Platinum Peel worked for you.</p>",
                             "type_preset": "paragraph"
                           },
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         }
                       },
                       "block_order": [
@@ -1596,23 +1498,22 @@
                     },
                     "group_118": {
                       "type": "group",
+                      "name": "2 · Add a before and after photo or a sh",
                       "settings": {
                         "content_direction": "row",
                         "vertical_on_mobile": false,
                         "gap": 10
                       },
-                      "name": "2 · Add a before and after photo or a sh",
                       "blocks": {
                         "icon_116": {
                           "type": "icon",
+                          "name": "Icon: check_box",
                           "settings": {
                             "icon": "check_box",
-                            "icon_color": "{{ settings.color_palette.background }}",
-                            "width": 20
+                            "width": 20,
+                            "icon_color": "{{ settings.color_palette.background }}"
                           },
-                          "name": "Icon: check_box",
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         },
                         "text_117": {
                           "type": "text",
@@ -1620,8 +1521,7 @@
                             "text": "<p>2 · Add a before and after photo or a short video.</p>",
                             "type_preset": "paragraph"
                           },
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         }
                       },
                       "block_order": [
@@ -1631,23 +1531,22 @@
                     },
                     "group_121": {
                       "type": "group",
+                      "name": "3 · [Earn XX nū119 Rewards points when y",
                       "settings": {
                         "content_direction": "row",
                         "vertical_on_mobile": false,
                         "gap": 10
                       },
-                      "name": "3 · [Earn XX nū119 Rewards points when y",
                       "blocks": {
                         "icon_119": {
                           "type": "icon",
+                          "name": "Icon: check_box",
                           "settings": {
                             "icon": "check_box",
-                            "icon_color": "{{ settings.color_palette.background }}",
-                            "width": 20
+                            "width": 20,
+                            "icon_color": "{{ settings.color_palette.background }}"
                           },
-                          "name": "Icon: check_box",
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         },
                         "text_120": {
                           "type": "text",
@@ -1655,8 +1554,7 @@
                             "text": "<p>3 · [Earn XX nū119 Rewards points when your story is approved.]</p>",
                             "type_preset": "paragraph"
                           },
-                          "blocks": {},
-                          "block_order": []
+                          "blocks": {}
                         }
                       },
                       "block_order": [
@@ -1679,8 +1577,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.accent_light }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1693,6 +1590,7 @@
             },
             "group_129": {
               "type": "group",
+              "name": "Form card",
               "settings": {
                 "content_direction": "column",
                 "gap": 14,
@@ -1703,17 +1601,15 @@
                 "padding-inline-start": 32,
                 "padding-inline-end": 32
               },
-              "name": "Form card",
               "blocks": {
                 "text_125": {
                   "type": "text",
+                  "name": "Form heading",
                   "settings": {
                     "text": "<p>Tell us your story</p>",
                     "type_preset": "h4"
                   },
-                  "name": "Form heading",
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "text_126": {
                   "type": "text",
@@ -1723,11 +1619,11 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 },
                 "contact_form_127": {
                   "type": "contact-form",
+                  "name": "Story form",
                   "settings": {
                     "width": "custom",
                     "custom_width": 100,
@@ -1737,17 +1633,15 @@
                     "input_border_color": "{{ settings.color_palette.color2 }}",
                     "border_radius": 16
                   },
-                  "name": "Story form",
                   "blocks": {
                     "submit-button": {
                       "type": "contact-form-submit-button",
+                      "static": true,
                       "settings": {
                         "label": "Submit my story",
                         "style_class": "button"
                       },
-                      "static": true,
-                      "blocks": {},
-                      "block_order": []
+                      "blocks": {}
                     }
                   },
                   "block_order": []
@@ -1760,8 +1654,7 @@
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
-                  "blocks": {},
-                  "block_order": []
+                  "blocks": {}
                 }
               },
               "block_order": [
@@ -1781,53 +1674,51 @@
       "block_order": [
         "custom_liquid_109",
         "group_130"
-      ]
-    },
-    "social": {
-      "type": "section",
-      "name": "Join the conversation",
+      ],
+      "name": "Share your story",
       "settings": {
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
-        "gap": 24,
+        "gap": 0,
         "padding-block-start": 80,
         "padding-block-end": 80
-      },
+      }
+    },
+    "social": {
+      "type": "section",
       "blocks": {
         "group_133": {
           "type": "group",
+          "name": "Header",
           "settings": {
             "content_direction": "column",
-            "gap": 10,
-            "horizontal_alignment_flex_direction_column": "center"
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 10
           },
-          "name": "Header",
           "blocks": {
             "text_131": {
               "type": "text",
+              "name": "Heading",
               "settings": {
                 "text": "<h2>Join the conversation</h2>",
-                "type_preset": "h2",
                 "width": "100%",
-                "alignment": "center"
+                "alignment": "center",
+                "type_preset": "h2"
               },
-              "name": "Heading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             },
             "text_132": {
               "type": "text",
+              "name": "Subheading",
               "settings": {
                 "text": "<p>Tag @nu119.beauty for a chance to be featured.</p>",
-                "type_preset": "rte",
                 "width": "100%",
-                "alignment": "center",
                 "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },
-              "name": "Subheading",
-              "blocks": {},
-              "block_order": []
+              "blocks": {}
             }
           },
           "block_order": [
@@ -1837,33 +1728,39 @@
         },
         "social_links_134": {
           "type": "social-links",
-          "settings": {
-            "instagram_url": "https://www.instagram.com/nu119.beauty",
-            "tiktok_url": "https://www.tiktok.com/@nu119.beauty",
-            "facebook_url": "https://www.facebook.com/",
-            "icon_color": "{{ settings.color_palette.brand }}"
-          },
           "name": "Social links",
-          "blocks": {},
-          "block_order": []
+          "settings": {
+            "icon_color": "{{ settings.color_palette.brand }}",
+            "facebook_url": "https://www.facebook.com/",
+            "instagram_url": "https://www.instagram.com/nu119.beauty",
+            "tiktok_url": "https://www.tiktok.com/@nu119.beauty"
+          },
+          "blocks": {}
         },
         "button_135": {
           "type": "button",
+          "name": "Follow @nu119.beauty",
           "settings": {
             "label": "Follow @nu119.beauty",
             "link": "https://www.instagram.com/nu119.beauty",
             "style_class": "button"
           },
-          "name": "Follow @nu119.beauty",
-          "blocks": {},
-          "block_order": []
+          "blocks": {}
         }
       },
       "block_order": [
         "group_133",
         "social_links_134",
         "button_135"
-      ]
+      ],
+      "name": "Join the conversation",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 24,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
     }
   },
   "order": [

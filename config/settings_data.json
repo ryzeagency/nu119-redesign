@@ -1,9 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
     "logo_height": 32,
     "logo_height_mobile": 26,
-    "page_background_color": "{{ settings.color_palette.background }}",
-    "page_width": "narrow",
     "page_text_color": "{{ settings.color_palette.foreground }}",
     "type_body_font": "inter_n4",
     "type_subheading_font": "inter_n6",
@@ -29,12 +36,20 @@
     "type_font_h4": "heading",
     "type_size_h4": "24",
     "type_line_height_h4": "display-tight",
+    "type_letter_spacing_h4": "heading-tight",
+    "type_case_h4": "none",
     "type_font_h5": "heading",
     "type_size_h5": "20",
     "type_line_height_h5": "display-normal",
+    "type_letter_spacing_h5": "heading-normal",
+    "type_case_h5": "none",
     "type_font_h6": "subheading",
     "type_size_h6": "12",
     "type_line_height_h6": "display-loose",
+    "type_letter_spacing_h6": "heading-loose",
+    "type_case_h6": "uppercase",
+    "page_background_color": "{{ settings.color_palette.background }}",
+    "page_width": "narrow",
     "page_transition_enabled": false,
     "transition_to_main_product": false,
     "card_hover_effect": "lift",
@@ -44,17 +59,23 @@
     "badge_sale_text_color": "{{ settings.color_palette.background }}",
     "badge_sold_out_background_color": "{{ settings.color_palette.sage }}",
     "badge_sold_out_text_color": "{{ settings.color_palette.foreground }}",
+    "badge_font_family": "accent",
     "badge_text_transform": "uppercase",
     "palette_primary_button_background": "{{ settings.color_palette.foreground }}",
     "palette_primary_button_text": "{{ settings.color_palette.background }}",
     "palette_primary_button_border": "{{ settings.color_palette.foreground }}",
     "primary_button_border_width": 0,
     "button_border_radius_primary": 100,
+    "type_font_button_primary": "accent",
+    "button_text_case_primary": "default",
     "palette_secondary_button_background": "rgba(0,0,0,0)",
     "palette_secondary_button_text": "{{ settings.color_palette.foreground }}",
     "palette_secondary_button_border": "{{ settings.color_palette.foreground }}",
     "secondary_button_border_width": 2,
     "button_border_radius_secondary": 100,
+    "type_font_button_secondary": "accent",
+    "button_text_case_secondary": "default",
+    "pills_border_radius": 40,
     "cart_type": "drawer",
     "cart_price_font": "subheading",
     "show_cart_note": false,
@@ -76,6 +97,8 @@
     "currency_code_enabled_product_pages": false,
     "currency_code_enabled_product_cards": false,
     "currency_code_enabled_cart_items": false,
+    "quick_add": true,
+    "mobile_quick_add": true,
     "quick_add_background": "{{ settings.color_palette.foreground }}",
     "quick_add_text": "{{ settings.color_palette.background }}",
     "product_corner_radius": 28,
@@ -93,6 +116,111 @@
     "variant_button_border_width": 1,
     "variant_button_radius": 100,
     "variant_button_width": "equal-width-buttons",
+    "content_for_index": [],
+    "blocks": {
+      "2200952712151285029": {
+        "type": "shopify://apps/microsoft-clarity/blocks/brandAgents_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "2567389343055140935": {
+        "type": "shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "13768625480086291342": {
+        "type": "shopify://apps/forms/blocks/forms/8744a304-fcb1-4347-b211-bb6b4759a76a",
+        "disabled": false,
+        "settings": {}
+      },
+      "4372178725680535858": {
+        "type": "shopify://apps/noem-ai-chatbot/blocks/chatbot/d340abfb-51e4-493a-96c9-89c97930d18c",
+        "disabled": false,
+        "settings": {
+          "chatbot_api_key": ""
+        }
+      },
+      "319724205969189013": {
+        "type": "shopify://apps/hulk-contact-form-builder/blocks/app-embed/b6b8dd14-356b-4725-a4ed-77232212b3c3",
+        "disabled": false,
+        "settings": {}
+      },
+      "11068332061543699368": {
+        "type": "shopify://apps/booster-page-speed-optimizer/blocks/app-embed/d920faf3-7c60-423a-9636-22618b5561b5",
+        "disabled": false,
+        "settings": {}
+      },
+      "14952540001915115444": {
+        "type": "shopify://apps/upcart-cart-drawer/blocks/app-embed/af3da5fb-f5f7-40ec-8273-41bf50059d4b",
+        "disabled": false,
+        "settings": {}
+      },
+      "10605408327587305396": {
+        "type": "shopify://apps/eg-auto-add-to-cart/blocks/app-embed/0f7d4f74-1e89-4820-aec4-6564d7e535d2",
+        "disabled": false,
+        "settings": {
+          "version": "v3"
+        }
+      },
+      "4015264832934714879": {
+        "type": "shopify://apps/cwillsendwill-popup-email/blocks/app/a5670cf8-5705-4b01-ad9e-447033feae26",
+        "disabled": false,
+        "settings": {
+          "enable_gdpr_mode": false,
+          "enable_cwtracks_listener": false
+        }
+      },
+      "6065014864672580889": {
+        "type": "shopify://apps/amp-slide-cart-drawer/blocks/app-embed/0a410b8d-7dc4-4f2d-b4e8-c12d34fd2255",
+        "disabled": false,
+        "settings": {}
+      },
+      "11753626725791430220": {
+        "type": "shopify://apps/ocu-post-purchase/blocks/cart-drawer/bfe6e378-b73a-4871-b8d3-7d6ede22678e",
+        "disabled": false,
+        "settings": {}
+      },
+      "3667842014806057753": {
+        "type": "shopify://apps/ocu-post-purchase/blocks/app-embed/bfe6e378-b73a-4871-b8d3-7d6ede22678e",
+        "disabled": false,
+        "settings": {
+          "allowed_templates": "",
+          "js_preloading_enabled": true
+        }
+      },
+      "477467645007963971": {
+        "type": "shopify://apps/salespop/blocks/app-embed/186a4bd9-a884-4fa6-909b-ea21f3455d23",
+        "disabled": false,
+        "settings": {}
+      },
+      "6174324309569838175": {
+        "type": "shopify://apps/smile-io/blocks/smile-shopify-app/2fae4e25-1841-4ea2-bc02-bd548478c4f6",
+        "disabled": false,
+        "settings": {}
+      },
+      "14180685425891500600": {
+        "type": "shopify://apps/ryviu-product-reviews/blocks/loyalty/807ad6ed-1a6a-4559-abea-ed062858d9da",
+        "disabled": false,
+        "settings": {}
+      },
+      "1990815452989453926": {
+        "type": "shopify://apps/ryviu-product-reviews/blocks/ryviu-js/807ad6ed-1a6a-4559-abea-ed062858d9da",
+        "disabled": false,
+        "settings": {
+          "lazy_load": true
+        }
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "1232542678405107163": {
+        "type": "shopify://apps/instafeed/blocks/head-block/c447db20-095d-4a10-9725-b5977662c9d5",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_palette": {
       "background": "#ffffff",
       "foreground": "#1c2421",
@@ -109,21 +237,7 @@
       "on_brand": "#d6ebe1",
       "on_dark": "#c3d6cd",
       "brand_line": "#2f7a5f"
-    },
-    "type_letter_spacing_h4": "heading-tight",
-    "type_case_h4": "none",
-    "type_letter_spacing_h5": "heading-normal",
-    "type_case_h5": "none",
-    "type_letter_spacing_h6": "heading-loose",
-    "type_case_h6": "uppercase",
-    "type_font_button_primary": "accent",
-    "button_text_case_primary": "default",
-    "type_font_button_secondary": "accent",
-    "button_text_case_secondary": "default",
-    "pills_border_radius": 40,
-    "badge_font_family": "accent",
-    "quick_add": true,
-    "mobile_quick_add": true
+    }
   },
   "presets": {
     "Horizon": {
