@@ -162,7 +162,8 @@
               "type": "image",
               "settings": {
                 "image_ratio": "landscape",
-                "border_radius": 20
+                "border_radius": 20,
+                "image": "shopify://shop_images/nu119-before-after-ball-of-foot-callus.webp"
               },
               "name": "Before / after photo",
               "blocks": {},
@@ -181,7 +182,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 16
+                    "border_radius": 16,
+                    "image": "shopify://shop_images/nu119-ugc-white-rug-foot-file.webp"
                   },
                   "name": "Customer photo 1",
                   "blocks": {},
@@ -191,7 +193,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 16
+                    "border_radius": 16,
+                    "image": "shopify://shop_images/nu119-ugc-pebble-shower-platinum-peel.webp"
                   },
                   "name": "Customer photo 2",
                   "blocks": {},

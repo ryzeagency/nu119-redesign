@@ -789,7 +789,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-platinum-peel-120ml-thumb.webp"
                   },
                   "name": "Platinum Peel image",
                   "blocks": {},
@@ -845,7 +846,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-luxury-foot-file-cutout.webp"
                   },
                   "name": "Luxury Foot File image",
                   "blocks": {},
@@ -901,7 +903,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-sodium-boost-skin-softening-oil-cutout.webp"
                   },
                   "name": "Skin Softening Oil image",
                   "blocks": {},
@@ -957,7 +960,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-softening-cuticle-oil-pen-cutout.webp"
                   },
                   "name": "Cuticle Oil Pen image",
                   "blocks": {},
@@ -1087,7 +1091,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 14
+                    "border_radius": 14,
+                    "image": "shopify://shop_images/nu119-deluxe-pedi-bundle-cutout.webp"
                   },
                   "name": "Deluxe Pedi Bundle image",
                   "blocks": {},
@@ -1181,7 +1186,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 14
+                    "border_radius": 14,
+                    "image": "shopify://shop_images/nu119-perfect-pedicure-bundle-cutout.webp"
                   },
                   "name": "Perfect Pedicure Bundle image",
                   "blocks": {},
@@ -1274,7 +1280,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 14
+                    "border_radius": 14,
+                    "image": "shopify://shop_images/nu119-travel-platinum-kit-cutout.webp"
                   },
                   "name": "Travel Platinum Kit image",
                   "blocks": {},

@@ -115,7 +115,8 @@
           "type": "image",
           "settings": {
             "image_ratio": "square",
-            "border_radius": 20
+            "border_radius": 20,
+            "image": "shopify://shop_images/nu119-platinum-peel-30ml-120ml.png"
           },
           "name": "Hero image (Platinum Peel 30 mL + 120 mL)",
           "blocks": {},
@@ -610,7 +611,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-diagram-skin-dry-layers-hydrating.jpg"
                   },
                   "name": "Diagram: Spray",
                   "blocks": {},
@@ -666,7 +668,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-diagram-skin-dry-callus-layers.jpg"
                   },
                   "name": "Diagram: Wait",
                   "blocks": {},
@@ -722,7 +725,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-diagram-skin-dead-cells-shedding.jpg"
                   },
                   "name": "Diagram: Massage",
                   "blocks": {},
@@ -778,7 +782,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-diagram-skin-smooth-renewed.jpg"
                   },
                   "name": "Diagram: File + rinse",
                   "blocks": {},
@@ -917,7 +922,8 @@
                 "image_ratio": "portrait",
                 "border_radius": 20,
                 "width": "custom",
-                "custom_width": 34
+                "custom_width": 34,
+                "image": "shopify://shop_images/nu119-platinum-peel-120ml-gel-swatch.webp"
               },
               "name": "Bottle + gel swatch",
               "blocks": {},
@@ -1510,7 +1516,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-platinum-peel-120ml-thumb.webp"
                   },
                   "name": "Platinum Peel image",
                   "blocks": {},
@@ -1566,7 +1573,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-luxury-foot-file-cutout.webp"
                   },
                   "name": "Luxury Foot File image",
                   "blocks": {},
@@ -1622,7 +1630,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-sodium-boost-skin-softening-oil-cutout.webp"
                   },
                   "name": "Skin Softening Oil image",
                   "blocks": {},
@@ -1678,7 +1687,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-softening-cuticle-oil-pen-cutout.webp"
                   },
                   "name": "Cuticle Oil Pen image",
                   "blocks": {},

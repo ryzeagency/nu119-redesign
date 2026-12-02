@@ -153,7 +153,8 @@
           "type": "image",
           "settings": {
             "image_ratio": "landscape",
-            "border_radius": 20
+            "border_radius": 20,
+            "image": "shopify://shop_images/nu119-hero-platinum-peel-foot-file-green.jpg"
           },
           "name": "Hero image",
           "blocks": {},
@@ -468,7 +469,8 @@
           "type": "image",
           "settings": {
             "image_ratio": "square",
-            "border_radius": 20
+            "border_radius": 20,
+            "image": "shopify://shop_images/nu119-platinum-peel-120ml.png"
           },
           "name": "Product image",
           "blocks": {},
@@ -1185,7 +1187,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "landscape",
-                    "border_radius": 14
+                    "border_radius": 14,
+                    "image": "shopify://shop_images/nu119-perfect-pedicure-bundle-cutout.webp"
                   },
                   "name": "Image",
                   "blocks": {},

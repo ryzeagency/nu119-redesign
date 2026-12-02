@@ -170,7 +170,8 @@
               "type": "image",
               "settings": {
                 "image_ratio": "landscape",
-                "border_radius": 28
+                "border_radius": 28,
+                "image": "shopify://shop_images/nu119-hero-platinum-peel-foot-file-green.jpg"
               },
               "name": "Hero video / product in use",
               "blocks": {},
@@ -189,7 +190,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "square",
-                    "border_radius": 28
+                    "border_radius": 28,
+                    "image": "shopify://shop_images/nu119-platinum-peel-120ml-cutout.webp"
                   },
                   "name": "Bottle cutout",
                   "blocks": {},
@@ -1437,7 +1439,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "landscape",
-                    "border_radius": 20
+                    "border_radius": 20,
+                    "image": "shopify://shop_images/nu119-travel-platinum-kit-cutout.webp"
                   },
                   "name": "Starter Kit image",
                   "blocks": {},
@@ -1540,7 +1543,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "landscape",
-                    "border_radius": 20
+                    "border_radius": 20,
+                    "image": "shopify://shop_images/nu119-perfect-pedicure-bundle-cutout.webp"
                   },
                   "name": "Bundle image",
                   "blocks": {},

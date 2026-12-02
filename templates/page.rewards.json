@@ -210,7 +210,8 @@
                   "type": "image",
                   "settings": {
                     "image_ratio": "landscape",
-                    "border_radius": 12
+                    "border_radius": 12,
+                    "image": "shopify://shop_images/nu119-platinum-peel-30ml.png"
                   },
                   "name": "Rewards visual",
                   "blocks": {},
