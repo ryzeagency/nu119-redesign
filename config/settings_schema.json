@@ -123,6 +123,23 @@
         "label": "t:options.heading"
       },
       {
+        "type": "select",
+        "id": "custom_heading_font",
+        "label": "Heading font override",
+        "info": "Self-hosted brand font. When set, it replaces the heading font above.",
+        "options": [
+          {
+            "value": "none",
+            "label": "None (use heading font)"
+          },
+          {
+            "value": "corben",
+            "label": "Corben"
+          }
+        ],
+        "default": "none"
+      },
+      {
         "type": "font_picker",
         "id": "type_accent_font",
         "default": "anonymous_pro_n4",

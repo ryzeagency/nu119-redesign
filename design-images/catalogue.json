@@ -1,0 +1,864 @@
+[
+  {
+    "file": "nu119-platinum-peel-120ml.png",
+    "source": "asset:153e7f962d66cea52f39010984c4fd16",
+    "kind": "product",
+    "description": "Platinum Peel Instant Foot Peel 120 ml bottle, front view on white.",
+    "used_on": [
+      "PDP-Live.dc.html"
+    ],
+    "alt": "Platinum Peel 120 mL bottle",
+    "width": 829,
+    "height": 829
+  },
+  {
+    "file": "nu119-platinum-peel-30ml.png",
+    "source": "asset:33257e6d3582cca2908daa78e1b3788b",
+    "kind": "product",
+    "description": "Platinum Peel Instant Foot Peel 30 ml bottle, angled cutout on transparent background.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "Platinum Peel 30 mL bottle",
+    "width": 200,
+    "height": 500
+  },
+  {
+    "file": "nu119-platinum-peel-30ml-120ml.png",
+    "source": "asset:4060410294a412d11cb5af9e9f508c91",
+    "kind": "product",
+    "description": "Platinum Peel 30 ml and 120 ml bottles side by side, angled cutout.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "Platinum Peel in 30 ml and 120 ml bottles",
+    "width": 489,
+    "height": 900
+  },
+  {
+    "file": "nu119-platinum-peel-120ml-with-foot-file.png",
+    "source": "asset:98e2f53cf096a558aa490d248a16300b",
+    "kind": "product",
+    "description": "Platinum Peel 120 ml bottle next to the stainless steel foot file, angled cutout.",
+    "used_on": [
+      "Affiliate.dc.html"
+    ],
+    "alt": "Platinum Peel Kit: Platinum Peel and Luxury Foot File",
+    "width": 499,
+    "height": 800
+  },
+  {
+    "file": "nu119-hero-platinum-peel-foot-file-green.jpg",
+    "source": "asset:bfca10a4bd5e1354ff1b350add1d4bfa",
+    "kind": "product",
+    "description": "Wide hero banner of the Platinum Peel 120 ml bottle and foot file on a dark green studio backdrop.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html"
+    ],
+    "alt": "",
+    "width": 1860,
+    "height": 846
+  },
+  {
+    "file": "nu119-before-after-heel-zoom-comparison.png",
+    "source": "asset:cfc8d10a55510fc55f38021f1aeca47a",
+    "kind": "before-after",
+    "description": "Before and after heel comparison with magnified circles showing cracked skin becoming smooth.",
+    "used_on": [
+      "PDP-Live.dc.html"
+    ],
+    "alt": "Heel before and after Platinum Peel: cracked, dry skin before; smooth skin after",
+    "width": 792,
+    "height": 356
+  },
+  {
+    "file": "nu119-before-heel-video-frame.jpg",
+    "source": "asset:a1673fc5ddcfdaef67c203c7f28bcf85",
+    "kind": "before-after",
+    "description": "Vertical close-up of a rough heel labelled \"Before:\", a frame from a customer video.",
+    "used_on": [
+      "PDP-Live.dc.html"
+    ],
+    "alt": "Platinum Peel demo video: heel before treatment",
+    "width": 675,
+    "height": 1200
+  },
+  {
+    "file": "nu119-before-after-feet-heels.jpg",
+    "source": "asset:7454d1ddc6d474cf87dedc7826b42910",
+    "kind": "before-after",
+    "description": "Two pairs of raised feet on white, calloused heels on the left and smooth heels on the right.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html"
+    ],
+    "alt": "Before and after: rough, dry heels and smooth, soft heels",
+    "width": 1120,
+    "height": 814
+  },
+  {
+    "file": "nu119-logo-tile-green.png",
+    "source": "asset:fcb113604ec8a75691e98435535a94c7",
+    "kind": "logo",
+    "description": "Square nu119 logo tile, white wordmark on dark green.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Community.dc.html",
+      "Rewards-Fun.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "nū119",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "file": "nu119-logo-white.png",
+    "source": "asset:3da18274d288c844f3ebef432c79f77c",
+    "kind": "logo",
+    "description": "White nu119 wordmark on a transparent background, used in the dark green footer.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "nū119",
+    "width": 600,
+    "height": 394
+  },
+  {
+    "file": "nu119-backdrop-green-studio.png",
+    "source": "asset:f499e2d2317cd209e5351a891e94068b",
+    "kind": "decorative",
+    "description": "Empty dark green studio backdrop with a soft spotlight and floor glow.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 1128,
+    "height": 1409
+  },
+  {
+    "file": "nu119-backdrop-green-studio-large.png",
+    "source": "asset:96b47e8007b13f66da8eaede3e15a2fa",
+    "kind": "decorative",
+    "description": "Larger version of the empty dark green studio backdrop with spotlight and floor glow.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Community.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 1204,
+    "height": 1505
+  },
+  {
+    "file": "nu119-gel-swatch.png",
+    "source": "asset:e425be70f190755b07a39f3a42ef9147",
+    "kind": "decorative",
+    "description": "Clear gel swatch smear cutout on transparent background.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 521,
+    "height": 354
+  },
+  {
+    "file": "nu119-texture-cracked-earth-teal.jpg",
+    "source": "asset:6b28a92812044f695cf6942c68c75454",
+    "kind": "decorative",
+    "description": "Teal-toned close-up texture of cracked dry earth.",
+    "used_on": [],
+    "alt": "",
+    "width": 1400,
+    "height": 900
+  },
+  {
+    "file": "nu119-texture-layered-leather.jpg",
+    "source": "asset:332af12227100626aab13e96c7893a08",
+    "kind": "decorative",
+    "description": "Macro texture of stacked layers of leather in assorted colours.",
+    "used_on": [],
+    "alt": "",
+    "width": 1400,
+    "height": 930
+  },
+  {
+    "file": "nu119-texture-leaf-veins.jpg",
+    "source": "asset:dca33e603ba76ad8a736ff1903552817",
+    "kind": "decorative",
+    "description": "Macro texture of a dry brown leaf showing its vein network.",
+    "used_on": [],
+    "alt": "",
+    "width": 1400,
+    "height": 930
+  },
+  {
+    "file": "nu119-diagram-skin-dry-layers-hydrating.jpg",
+    "source": "asset:b819867bdc986d61d563a4868f1d6f42",
+    "kind": "diagram",
+    "description": "Illustrated skin cross-section with thick dry flaky layers being covered in falling droplets.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "nu119-diagram-skin-dry-callus-layers.jpg",
+    "source": "asset:4d42b9582344dfa4ad653320580ed4ab",
+    "kind": "diagram",
+    "description": "Illustrated skin cross-section with a thick build-up of dry flaky callus layers on top.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "nu119-diagram-skin-dead-cells-shedding.jpg",
+    "source": "asset:d112cbe1bc417692a8aac3e717f42941",
+    "kind": "diagram",
+    "description": "Illustrated skin cross-section with dead skin flakes lifting away from the surface.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "nu119-diagram-skin-smooth-renewed.jpg",
+    "source": "asset:b54bba6c500c6214ccf316ecdfd91af3",
+    "kind": "diagram",
+    "description": "Illustrated skin cross-section with a smooth renewed surface and two moisture droplets.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "nu119-facebook-icon.png",
+    "source": "asset:accc0b4806277c91566ec16b902221da",
+    "kind": "social",
+    "description": "Glossy 3D light green Facebook \"f\" icon.",
+    "used_on": [
+      "Community.dc.html",
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 153,
+    "height": 256
+  },
+  {
+    "file": "nu119-instagram-icon.png",
+    "source": "asset:7c021c6b29f5dcd8b0c920442ba04d58",
+    "kind": "social",
+    "description": "Glossy 3D light green Instagram camera icon.",
+    "used_on": [
+      "Community.dc.html",
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 252,
+    "height": 256
+  },
+  {
+    "file": "nu119-tiktok-icon.png",
+    "source": "asset:e7019f0f3b2098f21410bed17a1a2691",
+    "kind": "social",
+    "description": "Glossy 3D light green TikTok note icon.",
+    "used_on": [
+      "Community.dc.html",
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 231,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-star-light-green-tilted.png",
+    "source": "asset:5688831d9c55b6702f2b6cbba3eb879e",
+    "kind": "icon",
+    "description": "Glossy 3D light green star, tilted.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 301,
+    "height": 338
+  },
+  {
+    "file": "nu119-icon-3d-star-light-green-padded.png",
+    "source": "asset:9f5d1b793ac18516f0280adf4c1caece",
+    "kind": "icon",
+    "description": "Glossy 3D light green star, upright with wide white padding.",
+    "used_on": [],
+    "alt": "",
+    "width": 374,
+    "height": 401
+  },
+  {
+    "file": "nu119-icon-3d-star-light-green.png",
+    "source": "asset:1c3dca70154a17484e593fb6375009b9",
+    "kind": "icon",
+    "description": "Glossy 3D light green star, upright and tightly cropped.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Community.dc.html",
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 245,
+    "height": 235
+  },
+  {
+    "file": "nu119-icon-3d-star-dark-green.png",
+    "source": "asset:091b00e445227b259587656f0c6fc67e",
+    "kind": "icon",
+    "description": "Glossy 3D dark green star.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 400,
+    "height": 378
+  },
+  {
+    "file": "nu119-icon-3d-gift-light-green.png",
+    "source": "asset:da86efb51895abfc55265ebcd976d014",
+    "kind": "icon",
+    "description": "Glossy 3D light green gift box with bow.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 235,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-gift-light-green-small.png",
+    "source": "asset:febf5a7250a1f9074aa9492e5202dd2b",
+    "kind": "icon",
+    "description": "Small glossy 3D light green gift box with bow, three-quarter view.",
+    "used_on": [],
+    "alt": "",
+    "width": 187,
+    "height": 219
+  },
+  {
+    "file": "nu119-icon-3d-gift-dark-green.png",
+    "source": "asset:fe45ca6290db4e69c7b0a8af955e3302",
+    "kind": "icon",
+    "description": "Glossy 3D dark green gift box with bow.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 359,
+    "height": 400
+  },
+  {
+    "file": "nu119-icon-3d-envelope-dark-green.png",
+    "source": "asset:f5286beda6be8f5a291ac9fe8004e120",
+    "kind": "icon",
+    "description": "Glossy 3D dark green envelope.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 287,
+    "height": 248
+  },
+  {
+    "file": "nu119-icon-3d-tag-light-green.png",
+    "source": "asset:b58cac065c8affcc8faaf0b7356a07f0",
+    "kind": "icon",
+    "description": "Glossy 3D light green blank price tag.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 255,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-discount-tag.png",
+    "source": "asset:a04467a6bc2523cdfa8ce9f342625735",
+    "kind": "icon",
+    "description": "Glossy 3D light green price tag with a percent sign.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 246,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-coupon-percent.png",
+    "source": "asset:7554c004c740f9bf22befd3c13de0c1e",
+    "kind": "icon",
+    "description": "Glossy 3D light green coupon ticket with a percent sign.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 165
+  },
+  {
+    "file": "nu119-icon-3d-birthday-cake.png",
+    "source": "asset:0258c36f75c5cc50720fc90f7f53f3b6",
+    "kind": "icon",
+    "description": "Glossy 3D light green birthday cake with one candle.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 193,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-infinity.png",
+    "source": "asset:631e04c08329ddccb56ee9278abb919d",
+    "kind": "icon",
+    "description": "Glossy 3D light green infinity symbol.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 131
+  },
+  {
+    "file": "nu119-icon-3d-heart.png",
+    "source": "asset:879166d33ec04de60ac36282f2055043",
+    "kind": "icon",
+    "description": "Glossy 3D light green heart.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 219
+  },
+  {
+    "file": "nu119-icon-3d-shopping-bag.png",
+    "source": "asset:9299d7297f5525b83010e1785d2188f5",
+    "kind": "icon",
+    "description": "Glossy 3D light green shopping bag.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 214,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-bag-checkmark.png",
+    "source": "asset:194b0bd3a6e8d3460d6a43475bfc9514",
+    "kind": "icon",
+    "description": "Glossy 3D light green shopping bag with a checkmark.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 220,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-people.png",
+    "source": "asset:9b9d881c36f984c7fa9fa04b316510ef",
+    "kind": "icon",
+    "description": "Glossy 3D light green two-person community icon.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 214
+  },
+  {
+    "file": "nu119-icon-3d-review-bubble-star.png",
+    "source": "asset:7a930c3ae24fa5037222cc41eea2b408",
+    "kind": "icon",
+    "description": "Glossy 3D light green speech bubble with a star, for reviews.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 235
+  },
+  {
+    "file": "nu119-icon-3d-sparkles.png",
+    "source": "asset:16d21f342fca1ce1e8330e1296184888",
+    "kind": "icon",
+    "description": "Glossy 3D light green pair of sparkles.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 251,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-sparkle-light-green.png",
+    "source": "asset:112c784c010ba999c37322f70a194c7a",
+    "kind": "icon",
+    "description": "Single glossy 3D light green four-point sparkle.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Community.dc.html",
+      "Rewards-Fun.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 252,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-sparkle-dark-green.png",
+    "source": "asset:0248fe739ce8c336765354fb86fe8217",
+    "kind": "icon",
+    "description": "Single glossy 3D dark green four-point sparkle.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "",
+    "width": 254,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-coin-stack.png",
+    "source": "asset:b313193a296b7574973ebad8d6c42b2e",
+    "kind": "icon",
+    "description": "Glossy 3D light green stack of coins with a dollar sign.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 235,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-sprout.png",
+    "source": "asset:6ce40dc1a189b665d9e5a5526434c657",
+    "kind": "icon",
+    "description": "Glossy 3D light green two-leaf sprout.",
+    "used_on": [],
+    "alt": "",
+    "width": 256,
+    "height": 237
+  },
+  {
+    "file": "nu119-icon-3d-119-badge.png",
+    "source": "asset:bf4f27ca802ac73088c490c14d812f78",
+    "kind": "icon",
+    "description": "Glossy 3D light green scalloped badge with the number 119.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 254
+  },
+  {
+    "file": "nu119-icon-3d-sun.png",
+    "source": "asset:2c4af7171b3cb94d2f0e3e1a67a026be",
+    "kind": "icon",
+    "description": "Glossy 3D light green sun.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 255
+  },
+  {
+    "file": "nu119-icon-3d-diamond.png",
+    "source": "asset:2df444e0c55784ebdab8d1291f75257f",
+    "kind": "icon",
+    "description": "Glossy 3D light green diamond gem.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 219
+  },
+  {
+    "file": "nu119-icon-3d-checkmark.png",
+    "source": "asset:891d0bbb2450eda6e46ceb1d20c60c58",
+    "kind": "icon",
+    "description": "Glossy 3D light green checkmark.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 256,
+    "height": 207
+  },
+  {
+    "file": "nu119-icon-3d-check-badge.png",
+    "source": "asset:2ca3fb43e181b416b4271c6369fecf09",
+    "kind": "icon",
+    "description": "Glossy 3D light green round badge with a dark green checkmark.",
+    "used_on": [
+      "Rewards-Fun.dc.html"
+    ],
+    "alt": "",
+    "width": 243,
+    "height": 256
+  },
+  {
+    "file": "nu119-icon-3d-stopwatch.png",
+    "source": "asset:0a072ee445719add0c5f166c5ad07c3e",
+    "kind": "icon",
+    "description": "Glossy 3D light green stopwatch.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 163,
+    "height": 201
+  },
+  {
+    "file": "nu119-platinum-peel-120ml-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Platinum Peel 120 ml bottle cutout on transparent background.",
+    "used_on": [
+      "Rewards-Signup.dc.html"
+    ],
+    "alt": "Platinum Peel instant foot peel, 120 ml",
+    "width": 420,
+    "height": 851
+  },
+  {
+    "file": "nu119-platinum-peel-120ml-thumb.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Small thumbnail of the Platinum Peel 120 ml bottle on white.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "Platinum Peel",
+    "width": 300,
+    "height": 299
+  },
+  {
+    "file": "nu119-platinum-peel-120ml-gel-swatch.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Platinum Peel 120 ml bottle with a swatch of clear gel at its base.",
+    "used_on": [
+      "Science.dc.html"
+    ],
+    "alt": "Platinum Peel bottle with a swatch of the gel",
+    "width": 360,
+    "height": 530
+  },
+  {
+    "file": "nu119-platinum-peel-kit-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Platinum Peel Kit: 120 ml bottle in front of the foot file.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html"
+    ],
+    "alt": "Platinum Peel Kit",
+    "width": 520,
+    "height": 520
+  },
+  {
+    "file": "nu119-travel-platinum-kit-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Travel Platinum Kit: 30 ml Platinum Peel bottle with the foot file.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html"
+    ],
+    "alt": "Travel Platinum Kit",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "file": "nu119-luxury-foot-file-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Luxury Foot File, both sides shown side by side on white.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "Luxury Foot File",
+    "width": 300,
+    "height": 300
+  },
+  {
+    "file": "nu119-sodium-boost-skin-softening-oil-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Sodium Boost skin softening oil dropper bottle on white.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "Skin Softening Oil",
+    "width": 300,
+    "height": 300
+  },
+  {
+    "file": "nu119-softening-cuticle-oil-pen-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Softening Cuticle Oil pen on white.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html",
+      "Science.dc.html"
+    ],
+    "alt": "Cuticle Oil Pen",
+    "width": 300,
+    "height": 300
+  },
+  {
+    "file": "nu119-deluxe-pedi-bundle-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Deluxe Pedi Bundle: Platinum Peel 120 ml, Sodium Boost oil and foot file.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html"
+    ],
+    "alt": "Deluxe Pedi Bundle",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "file": "nu119-perfect-pedicure-bundle-cutout.webp",
+    "source": "inline",
+    "kind": "product",
+    "description": "Perfect Pedicure Bundle: two soak pouches, Sodium Boost oil, foot file, Platinum Peel and cuticle oil pen.",
+    "used_on": [
+      "Affiliate-NoInfo.dc.html",
+      "Affiliate.dc.html"
+    ],
+    "alt": "Perfect Pedicure Bundle",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "file": "nu119-before-after-ball-of-foot-callus.webp",
+    "source": "inline",
+    "kind": "before-after",
+    "description": "Customer before and after photo of a calloused ball of foot turning smooth.",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "Customer before and after photos of rough, calloused feet on the left and smooth feet on the right",
+    "width": 560,
+    "height": 407
+  },
+  {
+    "file": "nu119-before-after-heels-video-thumbnail.webp",
+    "source": "inline",
+    "kind": "before-after",
+    "description": "Before and after cracked heel comparison with a play-button overlay (video thumbnail).",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "file": "nu119-ugc-shower-tiles-platinum-peel-kit.webp",
+    "source": "inline",
+    "kind": "lifestyle",
+    "description": "Woman seated on a tiled shower bench with Platinum Peel bottles and foot file composited beside her.",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 520,
+    "height": 520
+  },
+  {
+    "file": "nu119-ugc-white-rug-foot-file.webp",
+    "source": "inline",
+    "kind": "lifestyle",
+    "description": "Woman sitting on a white rug holding the foot file next to a Platinum Peel bottle.",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 520,
+    "height": 520
+  },
+  {
+    "file": "nu119-ugc-pebble-shower-platinum-peel.webp",
+    "source": "inline",
+    "kind": "lifestyle",
+    "description": "Woman sitting in a pebble-floor shower with a Platinum Peel bottle at her feet.",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 520,
+    "height": 520
+  },
+  {
+    "file": "nu119-ugc-bathroom-holding-peel-and-file.webp",
+    "source": "inline",
+    "kind": "lifestyle",
+    "description": "Woman in a white bathroom holding a Platinum Peel 30 ml bottle and the foot file.",
+    "used_on": [
+      "Community.dc.html"
+    ],
+    "alt": "",
+    "width": 520,
+    "height": 520
+  },
+  {
+    "file": "nu119-logo-outline-square.png",
+    "source": "inline",
+    "kind": "logo",
+    "description": "nu119 logo in black on white inside a thin square outline.",
+    "used_on": [
+      "Rewards-Signup.dc.html"
+    ],
+    "alt": "nū119",
+    "width": 141,
+    "height": 141
+  },
+  {
+    "file": "nu119-monstera-leaf-hexagons.webp",
+    "source": "inline",
+    "kind": "decorative",
+    "description": "Monstera leaf over thin hexagon line art on transparent background.",
+    "used_on": [
+      "Rewards-Signup.dc.html"
+    ],
+    "alt": "",
+    "width": 300,
+    "height": 536
+  }
+]

@@ -18,7 +18,7 @@
         "announcement_shipping": {
           "type": "_announcement",
           "settings": {
-            "text": "Free shipping on every order  ✦  [XX]-day money-back guarantee  ✦  [PROMO]",
+            "text": "Free shipping on orders over $75  ✦  Money-back guarantee",
             "font": "var(--font-accent--family)",
             "font_size": "0.75rem",
             "weight": "700",

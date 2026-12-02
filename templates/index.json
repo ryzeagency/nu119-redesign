@@ -130,7 +130,7 @@
                     "text_019": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>[4.X] · [X,XXX] reviews</p>",
+                        "text": "<p>Loved by thousands of happy feet</p>",
                         "type_preset": "paragraph",
                         "text_color": "{{ settings.color_palette.on_brand }}"
                       },
@@ -1261,7 +1261,8 @@
       "block_order": [
         "text_078",
         "group_084"
-      ]
+      ],
+      "disabled": true
     },
     "videos": {
       "type": "section",
@@ -1527,7 +1528,7 @@
                 "text_103": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>The full nū119 routine in one box. [List included items]</p>",
+                    "text": "<p>The full nū119 routine in one box: 30 mL Platinum Peel, Luxury Foot File, two Sodium Soaks and Sodium Boost Oil.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.on_brand }}"
                   },
@@ -1663,7 +1664,7 @@
                 "text_111": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>[4.X] from [X,XXX] reviews</strong></p>",
+                    "text": "<p><strong>Loved by thousands of happy feet</strong></p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.foreground }}"
                   },
@@ -1706,12 +1707,12 @@
                 "padding-inline-start": 32,
                 "padding-inline-end": 32
               },
-              "name": "Quote 1",
+              "name": "Quote: Tracy T.",
               "blocks": {
                 "text_114": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Short punchy verified review quote]”</p>",
+                    "text": "<p>“It takes 5 minutes a week and such a difference.”</p>",
                     "type_preset": "h4"
                   },
                   "name": "Quote",
@@ -1721,7 +1722,7 @@
                 "text_115": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Tracy T.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
@@ -1748,12 +1749,12 @@
                 "padding-inline-start": 32,
                 "padding-inline-end": 32
               },
-              "name": "Quote 2",
+              "name": "Quote: Jennifer A.",
               "blocks": {
                 "text_117": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Short punchy verified review quote]”</p>",
+                    "text": "<p>“We both were amazed this product worked so well!”</p>",
                     "type_preset": "h4"
                   },
                   "name": "Quote",
@@ -1763,7 +1764,7 @@
                 "text_118": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Jennifer A.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
@@ -1790,12 +1791,12 @@
                 "padding-inline-start": 32,
                 "padding-inline-end": 32
               },
-              "name": "Quote 3",
+              "name": "Quote: Suzanne H.",
               "blocks": {
                 "text_120": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Short punchy verified review quote]”</p>",
+                    "text": "<p>“It sure did, and on the very first treatment. Worth the investment!”</p>",
                     "type_preset": "h4"
                   },
                   "name": "Quote",
@@ -1805,7 +1806,7 @@
                 "text_121": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Suzanne H.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"

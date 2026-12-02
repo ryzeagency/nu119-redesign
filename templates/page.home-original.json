@@ -127,7 +127,7 @@
                 "text_008": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>[4.X]</strong> from [X,XXX] reviews</p>",
+                    "text": "<p>Loved by thousands of happy feet</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -274,7 +274,7 @@
             "text_019": {
               "type": "text",
               "settings": {
-                "text": "<p><strong>Free shipping</strong></p>",
+                "text": "<p><strong>Free shipping over $75</strong></p>",
                 "type_preset": "paragraph"
               },
               "blocks": {},
@@ -295,7 +295,7 @@
             "width": "fit-content",
             "horizontal_alignment": "center"
           },
-          "name": "[XX]-day guarantee",
+          "name": "Money-back guarantee",
           "blocks": {
             "icon_021": {
               "type": "icon",
@@ -310,7 +310,7 @@
             "text_022": {
               "type": "text",
               "settings": {
-                "text": "<p><strong>[XX]-day guarantee</strong></p>",
+                "text": "<p><strong>Money-back guarantee</strong></p>",
                 "type_preset": "paragraph"
               },
               "blocks": {},
@@ -1321,7 +1321,7 @@
                 "text_094": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>The full nū119 routine in one box. [List included items]</p>",
+                    "text": "<p>The full nū119 routine in one box: 30 mL Platinum Peel, Luxury Foot File, two Sodium Soaks and Sodium Boost Oil.</p>",
                     "type_preset": "rte"
                   },
                   "name": "Body",
@@ -1413,7 +1413,7 @@
             "text_100": {
               "type": "text",
               "settings": {
-                "text": "<h2>Loved by [XX,000]+ happy feet</h2>",
+                "text": "<h2>Loved by thousands of happy feet</h2>",
                 "type_preset": "h2",
                 "width": "100%",
                 "alignment": "center"
@@ -1446,7 +1446,7 @@
                 "text_102": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>[4.X] out of 5</strong> · [X,XXX] reviews</p>",
+                    "text": "<p>Real reviews from verified customers</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -1490,7 +1490,7 @@
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review 1",
+              "name": "Review: Tracy T.",
               "blocks": {
                 "text_105": {
                   "type": "text",
@@ -1506,7 +1506,7 @@
                 "text_106": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Review headline]</p>",
+                    "text": "<p>Easy to use</p>",
                     "type_preset": "h4"
                   },
                   "name": "Headline",
@@ -1516,7 +1516,7 @@
                 "text_107": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Verified customer review]”</p>",
+                    "text": "<p>“This is the easiest product to use that keeps your feet looking healthy. It takes 5 minutes a week and such a difference. It’s a must for sandal weather.”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -1527,7 +1527,7 @@
                 "text_108": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Tracy T.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
@@ -1559,7 +1559,7 @@
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review 2",
+              "name": "Review: Jennifer A.",
               "blocks": {
                 "text_110": {
                   "type": "text",
@@ -1575,7 +1575,7 @@
                 "text_111": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Review headline]</p>",
+                    "text": "<p>Amazing!!!!</p>",
                     "type_preset": "h4"
                   },
                   "name": "Headline",
@@ -1585,7 +1585,7 @@
                 "text_112": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Verified customer review]”</p>",
+                    "text": "<p>“Just for clarification, this is my husband’s foot LOL! We both were amazed this product worked so well! A must for everyone’s pedi basket!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -1596,7 +1596,7 @@
                 "text_113": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Jennifer A.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
@@ -1628,7 +1628,7 @@
                 "padding-inline-start": 24,
                 "padding-inline-end": 24
               },
-              "name": "Review 3",
+              "name": "Review: Suzanne H.",
               "blocks": {
                 "text_115": {
                   "type": "text",
@@ -1644,7 +1644,7 @@
                 "text_116": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Review headline]</p>",
+                    "text": "<p>Worth the investment</p>",
                     "type_preset": "h4"
                   },
                   "name": "Headline",
@@ -1654,7 +1654,7 @@
                 "text_117": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>“[Verified customer review]”</p>",
+                    "text": "<p>“Heard about it on YouTube, didn’t really think it would do anything to improve the ugly callouses I get on the outer side of my big toes. But it sure did, and on the very first treatment. Worth the investment!”</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -1665,7 +1665,7 @@
                 "text_118": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[Name] · Verified Buyer</p>",
+                    "text": "<p><strong>Suzanne H.</strong> · Verified Customer</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"
@@ -1742,7 +1742,7 @@
             "text_123": {
               "type": "text",
               "settings": {
-                "text": "<p>nū119 makes salon-level foot care you can do at home: exfoliating treatments, pedicure tools and skin-softening products that work fast and feel good. [Founder / brand story copy]</p>",
+                "text": "<p>nū119 makes salon-level foot care you can do at home: exfoliating treatments, pedicure tools and skin-softening products that work fast and feel good.</p>",
                 "type_preset": "rte",
                 "text_color": "{{ settings.color_palette.color1 }}"
               },

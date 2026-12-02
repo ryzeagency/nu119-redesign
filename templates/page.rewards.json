@@ -996,25 +996,11 @@
             "group_063",
             "group_067"
           ]
-        },
-        "text_069": {
-          "type": "text",
-          "settings": {
-            "text": "<p>[How rewards apply at checkout: code or auto-apply, and any reward expiry. CONFIRM before launch]</p>",
-            "type_preset": "custom",
-            "font_size": "0.875rem",
-            "width": "100%",
-            "alignment": "center",
-            "text_color": "{{ settings.color_palette.color1 }}"
-          },
-          "blocks": {},
-          "block_order": []
         }
       },
       "block_order": [
         "group_055",
-        "group_068",
-        "text_069"
+        "group_068"
       ]
     },
     "examples": {
@@ -1710,7 +1696,7 @@
                 "text_120": {
                   "type": "text",
                   "settings": {
-                    "text": "<ul><li>Free shipping on every order</li><li>First access to sales and launches</li><li>A yearly gift [to be defined]</li><li>VIP days</li></ul>",
+                    "text": "<ul><li>Free shipping on every order</li><li>First access to sales and launches</li><li>A yearly gift</li><li>VIP days</li></ul>",
                     "type_preset": "rte"
                   },
                   "name": "Perks",
@@ -1954,30 +1940,6 @@
                   "block_order": [
                     "text_136"
                   ]
-                },
-                "accordion_row_139": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "What happens to points if I return something?",
-                    "open_by_default": false
-                  },
-                  "name": "What happens to points if I return somet",
-                  "blocks": {
-                    "text_138": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>[PENDING REFUND TEST — points earned on returned items are reversed]</p>",
-                        "type_preset": "rte",
-                        "text_color": "{{ settings.color_palette.color1 }}"
-                      },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
-                    }
-                  },
-                  "block_order": [
-                    "text_138"
-                  ]
                 }
               },
               "block_order": [
@@ -1986,8 +1948,7 @@
                 "accordion_row_131",
                 "accordion_row_133",
                 "accordion_row_135",
-                "accordion_row_137",
-                "accordion_row_139"
+                "accordion_row_137"
               ]
             }
           },

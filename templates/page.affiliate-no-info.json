@@ -1135,16 +1135,6 @@
                   },
                   "name": "Price + button",
                   "blocks": {
-                    "text_076": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>[$XX.XX]</p>",
-                        "type_preset": "h4"
-                      },
-                      "name": "Price",
-                      "blocks": {},
-                      "block_order": []
-                    },
                     "button_077": {
                       "type": "button",
                       "settings": {
@@ -1158,7 +1148,6 @@
                     }
                   },
                   "block_order": [
-                    "text_076",
                     "button_077"
                   ]
                 }
@@ -1211,7 +1200,7 @@
                 "text_082": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>30 ml Platinum Peel, Luxury Foot File, two Sodium Soaks, Sodium Boost Oil [and Silver Moon Balm].</p>",
+                    "text": "<p>30 mL Platinum Peel, Luxury Foot File, two Sodium Soaks and Sodium Boost Oil.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -1304,7 +1293,7 @@
                 "text_089": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>30 ml Platinum Peel and Luxury Foot File. Perfect for first-timers.</p>",
+                    "text": "<p>30 mL Platinum Peel and Luxury Foot File. Perfect for first-timers.</p>",
                     "type_preset": "rte",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },

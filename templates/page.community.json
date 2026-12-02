@@ -127,7 +127,7 @@
                 "text_008": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>[4.X]</strong> average rating</p>",
+                    "text": "<p>Real reviews from verified customers</p>",
                     "type_preset": "paragraph",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   },
@@ -862,75 +862,10 @@
                 "text_062",
                 "text_063"
               ]
-            },
-            "group_068": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "gap": 12,
-                "background_color": "{{ settings.color_palette.background }}",
-                "border_radius": 28,
-                "height": "fill",
-                "padding-block-start": 28,
-                "padding-block-end": 28,
-                "padding-inline-start": 28,
-                "padding-inline-end": 28,
-                "border": "solid",
-                "border_color": "{{ settings.color_palette.color2 }}",
-                "horizontal_alignment_flex_direction_column": "center"
-              },
-              "name": "Rating summary",
-              "blocks": {
-                "text_065": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>[4.X]</p>",
-                    "type_preset": "h1",
-                    "width": "100%",
-                    "alignment": "center",
-                    "text_color": "{{ settings.color_palette.brand }}"
-                  },
-                  "name": "Average",
-                  "blocks": {},
-                  "block_order": []
-                },
-                "text_066": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>★★★★★</p>",
-                    "type_preset": "h4",
-                    "width": "100%",
-                    "alignment": "center",
-                    "text_color": "{{ settings.color_palette.star }}"
-                  },
-                  "name": "Stars",
-                  "blocks": {},
-                  "block_order": []
-                },
-                "text_067": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Based on [X,XXX] verified reviews</p>",
-                    "type_preset": "custom",
-                    "font_size": "0.875rem",
-                    "width": "100%",
-                    "alignment": "center",
-                    "text_color": "{{ settings.color_palette.color1 }}"
-                  },
-                  "blocks": {},
-                  "block_order": []
-                }
-              },
-              "block_order": [
-                "text_065",
-                "text_066",
-                "text_067"
-              ]
             }
           },
           "block_order": [
-            "group_064",
-            "group_068"
+            "group_064"
           ]
         },
         "group_106": {
@@ -1648,20 +1583,10 @@
                           "name": "Icon: check_box",
                           "blocks": {},
                           "block_order": []
-                        },
-                        "text_120": {
-                          "type": "text",
-                          "settings": {
-                            "text": "<p>3 · [Earn XX nū119 Rewards points when your story is approved.]</p>",
-                            "type_preset": "paragraph"
-                          },
-                          "blocks": {},
-                          "block_order": []
                         }
                       },
                       "block_order": [
-                        "icon_119",
-                        "text_120"
+                        "icon_119"
                       ]
                     }
                   },
@@ -1670,25 +1595,13 @@
                     "group_118",
                     "group_121"
                   ]
-                },
-                "text_123": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>[Photo/video uploads and star ratings need a reviews or forms app — see notes.]</p>",
-                    "type_preset": "custom",
-                    "font_size": "0.875rem",
-                    "text_color": "{{ settings.color_palette.accent_light }}"
-                  },
-                  "blocks": {},
-                  "block_order": []
                 }
               },
               "block_order": [
                 "text_110",
                 "text_111",
                 "text_112",
-                "group_122",
-                "text_123"
+                "group_122"
               ]
             },
             "group_129": {
@@ -1755,7 +1668,7 @@
                 "text_128": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>By submitting, you give nū119 permission to share your review, photos and video on its website, emails and social media, and confirm you’re 18 or older and the content is your own. [Link to content terms]</p>",
+                    "text": "<p>By submitting, you give nū119 permission to share your review, photos and video on its website, emails and social media, and confirm you’re 18 or older and the content is your own.</p>",
                     "type_preset": "custom",
                     "font_size": "0.875rem",
                     "text_color": "{{ settings.color_palette.color1 }}"

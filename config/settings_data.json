@@ -123,7 +123,8 @@
     "pills_border_radius": 40,
     "badge_font_family": "accent",
     "quick_add": true,
-    "mobile_quick_add": true
+    "mobile_quick_add": true,
+    "custom_heading_font": "corben"
   },
   "presets": {
     "Horizon": {

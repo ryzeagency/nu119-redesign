@@ -28,7 +28,7 @@
         "text_700": {
           "type": "text",
           "settings": {
-            "text": "<h2>Get [XX]% off your first order</h2>",
+            "text": "<h2>Join the nū119 list</h2>",
             "type_preset": "h2",
             "width": "100%"
           },

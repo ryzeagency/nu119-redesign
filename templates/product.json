@@ -279,7 +279,7 @@
                         "gap": 8,
                         "width": "fill"
                       },
-                      "name": "[Cruelty Free?]",
+                      "name": "Free shipping over $75",
                       "blocks": {
                         "icon_015": {
                           "type": "icon",
@@ -295,7 +295,7 @@
                         "text_016": {
                           "type": "text",
                           "settings": {
-                            "text": "<p><strong>[Cruelty Free?]</strong></p>",
+                            "text": "<p><strong>Free shipping over $75</strong></p>",
                             "type_preset": "custom",
                             "font_size": "0.875rem",
                             "text_color": "{{ settings.color_palette.foreground }}"
@@ -317,7 +317,7 @@
                         "gap": 8,
                         "width": "fill"
                       },
-                      "name": "[Free Returns?]",
+                      "name": "Money-back guarantee",
                       "blocks": {
                         "icon_018": {
                           "type": "icon",
@@ -333,7 +333,7 @@
                         "text_019": {
                           "type": "text",
                           "settings": {
-                            "text": "<p><strong>[Free Returns?]</strong></p>",
+                            "text": "<p><strong>Money-back guarantee</strong></p>",
                             "type_preset": "custom",
                             "font_size": "0.875rem",
                             "text_color": "{{ settings.color_palette.foreground }}"
@@ -404,7 +404,7 @@
                     "text_025": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Free shipping on all orders. [XX]-day money-back guarantee. [Link to policy]</p>",
+                        "text": "<p>Free shipping on orders over $75, plus our money-back guarantee.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },

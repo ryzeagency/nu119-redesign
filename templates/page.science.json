@@ -1383,7 +1383,7 @@
                     "text_096": {
                       "type": "text",
                       "settings": {
-                        "text": "<ul><li><strong>Glycolic Acid</strong> (AHA): Loosens the bonds that hold dull, dead surface skin in place so it lifts away with a quick massage.</li><li><strong>Lactic Acid</strong> (AHA): A gentle exfoliating acid that also helps skin hold on to moisture.</li><li><strong>Malic Acid</strong> (AHA): Rounds out the acid blend to help smooth rough, uneven texture.</li><li><strong>Salicylic Acid</strong> (BHA): Works on thicker, built-up spots like heels and the balls of the feet.</li><li><strong>Prickly Pear</strong> (Botanical): A plant extract that leaves skin feeling soft and comforted.</li><li><strong>Eucalyptus</strong> (Botanical): Adds a fresh, clean feel to every use.</li><li><strong>Glycerin</strong> (Hydrator): Draws in moisture so feet feel soft, not stripped.</li></ul><p><strong>Full ingredient list:</strong> Water (Aqua), Alcohol Denat., Glycolic Acid, Glycerin, Carbomer, Propanediol, PEG-60 Hydrogenated Castor Oil, Cetrimonium Chloride, Lactic Acid, Malic Acid, Salicylic Acid, Phenoxyethanol, Caprylyl Glycol, Opuntia Ficus-Indica Stem Extract, Eucalyptus Globulus Leaf Extract, Citric Acid, Sodium Benzoate, Potassium Sorbate, Fragrance (Parfum), D-Limonene, Benzyl Benzoate. [Confirm against current label]</p>",
+                        "text": "<ul><li><strong>Glycolic Acid</strong> (AHA): Loosens the bonds that hold dull, dead surface skin in place so it lifts away with a quick massage.</li><li><strong>Lactic Acid</strong> (AHA): A gentle exfoliating acid that also helps skin hold on to moisture.</li><li><strong>Malic Acid</strong> (AHA): Rounds out the acid blend to help smooth rough, uneven texture.</li><li><strong>Salicylic Acid</strong> (BHA): Works on thicker, built-up spots like heels and the balls of the feet.</li><li><strong>Prickly Pear</strong> (Botanical): A plant extract that leaves skin feeling soft and comforted.</li><li><strong>Eucalyptus</strong> (Botanical): Adds a fresh, clean feel to every use.</li><li><strong>Glycerin</strong> (Hydrator): Draws in moisture so feet feel soft, not stripped.</li></ul><p><strong>Full ingredient list:</strong> Water (Aqua), Alcohol Denat., Glycolic Acid, Glycerin, Carbomer, Propanediol, PEG-60 Hydrogenated Castor Oil, Cetrimonium Chloride, Lactic Acid, Malic Acid, Salicylic Acid, Phenoxyethanol, Caprylyl Glycol, Opuntia Ficus-Indica Stem Extract, Eucalyptus Globulus Leaf Extract, Citric Acid, Sodium Benzoate, Potassium Sorbate, Fragrance (Parfum), D-Limonene, Benzyl Benzoate.</p>",
                         "type_preset": "rte",
                         "text_color": "{{ settings.color_palette.color1 }}"
                       },
@@ -2563,30 +2563,6 @@
                     "text_182"
                   ]
                 },
-                "accordion_row_185": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "Can I use it on sensitive skin?",
-                    "open_by_default": false
-                  },
-                  "name": "Can I use it on sensitive skin?",
-                  "blocks": {
-                    "text_184": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>[Confirm with the product label: patch-test guidance, and avoid broken or irritated skin.]</p>",
-                        "type_preset": "rte",
-                        "text_color": "{{ settings.color_palette.color1 }}"
-                      },
-                      "name": "Answer",
-                      "blocks": {},
-                      "block_order": []
-                    }
-                  },
-                  "block_order": [
-                    "text_184"
-                  ]
-                },
                 "accordion_row_187": {
                   "type": "_accordion-row",
                   "settings": {
@@ -2616,7 +2592,6 @@
                 "accordion_row_179",
                 "accordion_row_181",
                 "accordion_row_183",
-                "accordion_row_185",
                 "accordion_row_187"
               ]
             }
