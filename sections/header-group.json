@@ -18,13 +18,13 @@
         "announcement_shipping": {
           "type": "_announcement",
           "settings": {
-            "text": "Free shipping on all orders · [XX]-day money-back guarantee",
-            "font": "var(--font-subheading--family)",
+            "text": "Free shipping on every order  ✦  [XX]-day money-back guarantee  ✦  [PROMO]",
+            "font": "var(--font-accent--family)",
             "font_size": "0.75rem",
-            "weight": "600",
+            "weight": "700",
             "letter_spacing": "loose",
             "case": "uppercase",
-            "text_color": "{{ settings.color_palette.background }}"
+            "text_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         }
@@ -35,7 +35,7 @@
       "settings": {
         "speed": 5,
         "section_width": "full-width",
-        "background_color": "{{ settings.color_palette.brand }}",
+        "background_color": "{{ settings.color_palette.mint }}",
         "divider_width": 0,
         "padding-block-start": 10,
         "padding-block-end": 10
@@ -75,8 +75,8 @@
         }
       },
       "settings": {
-        "logo_position": "center",
-        "menu_position": "left",
+        "logo_position": "left",
+        "menu_position": "center",
         "menu_row": "top",
         "show_search": true,
         "search_position": "right",
@@ -93,7 +93,7 @@
         "background_color_top": "{{ settings.color_palette.background }}",
         "text_color_top": "{{ settings.color_palette.foreground }}",
         "bubble_style": "custom",
-        "bubble_background_color": "{{ settings.color_palette.brand }}",
+        "bubble_background_color": "{{ settings.color_palette.foreground }}",
         "bubble_text_color": "{{ settings.color_palette.background }}",
         "enable_transparent_header_home": false,
         "enable_transparent_header_product": false,

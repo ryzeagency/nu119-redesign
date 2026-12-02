@@ -73,7 +73,11 @@
           "sage": "#dfe8e3",
           "mist": "#f5f8f6",
           "accent_light": "#9fd3bd",
-          "star": "#c98a00"
+          "star": "#c98a00",
+          "brand_light": "#0b6a4c",
+          "on_brand": "#d6ebe1",
+          "on_dark": "#c3d6cd",
+          "brand_line": "#2f7a5f"
         }
       }
     ]

@@ -869,7 +869,7 @@
                 "content_direction": "column",
                 "gap": 12,
                 "background_color": "{{ settings.color_palette.background }}",
-                "border_radius": 20,
+                "border_radius": 28,
                 "height": "fill",
                 "padding-block-start": 28,
                 "padding-block-end": 28,
