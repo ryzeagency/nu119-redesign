@@ -1,0 +1,2703 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section",
+      "name": "Hero",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 48,
+        "padding-block-start": 64,
+        "padding-block-end": 64,
+        "background_color": "{{ settings.color_palette.mint }}"
+      },
+      "blocks": {
+        "group_035": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 22,
+            "width": "custom",
+            "custom_width": 48
+          },
+          "name": "Content",
+          "blocks": {
+            "text_029": {
+              "type": "text",
+              "settings": {
+                "text": "<p>The science of soft feet</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_030": {
+              "type": "text",
+              "settings": {
+                "text": "<h1>Meet the next element in beauty</h1>",
+                "type_preset": "h1"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_031": {
+              "type": "text",
+              "settings": {
+                "text": "<p>There are only 118 elements found in nature. We invite you to discover number 119: the best of nature, plus cutting-edge science, for salon-level results at home.</p>",
+                "type_preset": "rte",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Body",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_034": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 12
+              },
+              "name": "Buttons",
+              "blocks": {
+                "button_032": {
+                  "type": "button",
+                  "settings": {
+                    "label": "See how it works",
+                    "link": "#how",
+                    "style_class": "button"
+                  },
+                  "name": "See how it works",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "button_033": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Ingredients",
+                    "link": "#ingredients",
+                    "style_class": "button-secondary"
+                  },
+                  "name": "Ingredients",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "button_032",
+                "button_033"
+              ]
+            }
+          },
+          "block_order": [
+            "text_029",
+            "text_030",
+            "text_031",
+            "group_034"
+          ]
+        },
+        "image_036": {
+          "type": "image",
+          "settings": {
+            "image_ratio": "square",
+            "border_radius": 20
+          },
+          "name": "Hero image (Platinum Peel 30 mL + 120 mL)",
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "group_035",
+        "image_036"
+      ]
+    },
+    "benefits": {
+      "type": "marquee",
+      "name": "Benefits marquee",
+      "settings": {
+        "background_color": "{{ settings.color_palette.brand }}",
+        "gap_between_elements": 28,
+        "padding-block-start": 18,
+        "padding-block-end": 18
+      },
+      "blocks": {
+        "text_037": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Softens skin</p>",
+            "type_preset": "h4"
+          },
+          "name": "Softens skin",
+          "blocks": {},
+          "block_order": []
+        },
+        "icon_038": {
+          "type": "icon",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "{{ settings.color_palette.accent_light }}",
+            "width": 20
+          },
+          "name": "Icon: leaf",
+          "blocks": {},
+          "block_order": []
+        },
+        "text_039": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lifts away dead skin</p>",
+            "type_preset": "h4"
+          },
+          "name": "Lifts away dead skin",
+          "blocks": {},
+          "block_order": []
+        },
+        "icon_040": {
+          "type": "icon",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "{{ settings.color_palette.accent_light }}",
+            "width": 20
+          },
+          "name": "Icon: leaf",
+          "blocks": {},
+          "block_order": []
+        },
+        "text_041": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hydrates</p>",
+            "type_preset": "h4"
+          },
+          "name": "Hydrates",
+          "blocks": {},
+          "block_order": []
+        },
+        "icon_042": {
+          "type": "icon",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "{{ settings.color_palette.accent_light }}",
+            "width": 20
+          },
+          "name": "Icon: leaf",
+          "blocks": {},
+          "block_order": []
+        },
+        "text_043": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Smooths rough heels</p>",
+            "type_preset": "h4"
+          },
+          "name": "Smooths rough heels",
+          "blocks": {},
+          "block_order": []
+        },
+        "icon_044": {
+          "type": "icon",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "{{ settings.color_palette.accent_light }}",
+            "width": 20
+          },
+          "name": "Icon: leaf",
+          "blocks": {},
+          "block_order": []
+        },
+        "text_045": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Fresh + relaxed</p>",
+            "type_preset": "h4"
+          },
+          "name": "Fresh + relaxed",
+          "blocks": {},
+          "block_order": []
+        },
+        "icon_046": {
+          "type": "icon",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "{{ settings.color_palette.accent_light }}",
+            "width": 20
+          },
+          "name": "Icon: leaf",
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "text_037",
+        "icon_038",
+        "text_039",
+        "icon_040",
+        "text_041",
+        "icon_042",
+        "text_043",
+        "icon_044",
+        "text_045",
+        "icon_046"
+      ]
+    },
+    "problem": {
+      "type": "section",
+      "name": "Why feet get rough",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "group_050": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_047": {
+              "type": "text",
+              "settings": {
+                "text": "<p>The problem</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_048": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Why feet get rough</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_049": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Your feet carry you everywhere, and the skin on them shows it.</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_047",
+            "text_048",
+            "text_049"
+          ]
+        },
+        "group_063": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 20,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Causes",
+          "blocks": {
+            "group_054": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.mist }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 28,
+                "padding-block-end": 28,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "name": "01 Pressure + friction",
+              "blocks": {
+                "text_051": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>01</p>",
+                    "type_preset": "h2",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Number",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_052": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Pressure + friction</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_053": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Every step, shoe and sandal rubs the same spots, so skin on heels and toes thickens to protect itself.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_051",
+                "text_052",
+                "text_053"
+              ]
+            },
+            "group_058": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.mist }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 28,
+                "padding-block-end": 28,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "name": "02 Slow turnover",
+              "blocks": {
+                "text_055": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>02</p>",
+                    "type_preset": "h2",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Number",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_056": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Slow turnover</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_057": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Dead skin cells pile up faster on feet than almost anywhere else, leaving them dull, dry and rough.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_055",
+                "text_056",
+                "text_057"
+              ]
+            },
+            "group_062": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.mist }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 28,
+                "padding-block-end": 28,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "name": "03 Scrubbing isn’t enough",
+              "blocks": {
+                "text_059": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>03</p>",
+                    "type_preset": "h2",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Number",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_060": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Scrubbing isn’t enough</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_061": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Pumice and scrubs only work on the surface, and sock peels can leave you shedding for days.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_059",
+                "text_060",
+                "text_061"
+              ]
+            }
+          },
+          "block_order": [
+            "group_054",
+            "group_058",
+            "group_062"
+          ]
+        }
+      },
+      "block_order": [
+        "group_050",
+        "group_063"
+      ]
+    },
+    "how": {
+      "type": "section",
+      "name": "How it works",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.mist }}"
+      },
+      "blocks": {
+        "custom_liquid_064": {
+          "type": "custom-liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"how\" style=\"scroll-margin-top:120px;height:0;margin-block-end:-32px\"></div>"
+          },
+          "name": "Anchor #how",
+          "blocks": {},
+          "block_order": []
+        },
+        "group_068": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_065": {
+              "type": "text",
+              "settings": {
+                "text": "<p>How it works</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_066": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>What happens in 2 minutes</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_067": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Here’s what Platinum Peel does at each step.</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_065",
+            "text_066",
+            "text_067"
+          ]
+        },
+        "group_085": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 16,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Steps",
+          "blocks": {
+            "group_072": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "1 Spray",
+              "blocks": {
+                "image_069": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Diagram: Spray",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_070": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>1 · Spray</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_071": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Mist Platinum Peel over clean, dry feet. The multi-acid blend coats rough areas.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_069",
+                "text_070",
+                "text_071"
+              ]
+            },
+            "group_076": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "2 Wait",
+              "blocks": {
+                "image_073": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Diagram: Wait",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_074": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>2 · Wait</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_075": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>For a few seconds, the acids get to work loosening the bonds between dead skin cells.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_073",
+                "text_074",
+                "text_075"
+              ]
+            },
+            "group_080": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "3 Massage",
+              "blocks": {
+                "image_077": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Diagram: Massage",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_078": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>3 · Massage</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_079": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Rub gently and the loosened dead skin lifts away as you massage.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_077",
+                "text_078",
+                "text_079"
+              ]
+            },
+            "group_084": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "4 File + rinse",
+              "blocks": {
+                "image_081": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Diagram: File + rinse",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_082": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>4 · File + rinse</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_083": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Smooth what’s left with the Luxury Foot File, rinse, and reveal soft, smooth skin.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_081",
+                "text_082",
+                "text_083"
+              ]
+            }
+          },
+          "block_order": [
+            "group_072",
+            "group_076",
+            "group_080",
+            "group_084"
+          ]
+        }
+      },
+      "block_order": [
+        "custom_liquid_064",
+        "group_068",
+        "group_085"
+      ]
+    },
+    "ingredients": {
+      "type": "section",
+      "name": "Ingredients",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "custom_liquid_086": {
+          "type": "custom-liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"ingredients\" style=\"scroll-margin-top:120px;height:0;margin-block-end:-32px\"></div>"
+          },
+          "name": "Anchor #ingredients",
+          "blocks": {},
+          "block_order": []
+        },
+        "group_090": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_087": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Ingredients</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_088": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Inspired by nature, perfected by science</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_089": {
+              "type": "text",
+              "settings": {
+                "text": "<p>A blend of four exfoliating acids and botanical extracts.</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_087",
+            "text_088",
+            "text_089"
+          ]
+        },
+        "group_095": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 24,
+            "vertical_alignment": "center"
+          },
+          "name": "Ingredients",
+          "blocks": {
+            "image_091": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "border_radius": 20,
+                "width": "custom",
+                "custom_width": 34
+              },
+              "name": "Bottle + gel swatch",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_094": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12
+              },
+              "name": "Ingredient tiles",
+              "blocks": {
+                "group_092": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 12
+                  },
+                  "name": "Acids",
+                  "blocks": {
+                    "group_004": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.brand }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Glycolic Acid",
+                      "blocks": {
+                        "text_001": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>AHA · 01</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.accent_light }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_002": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Gl</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_003": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Glycolic Acid</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_001",
+                        "text_002",
+                        "text_003"
+                      ]
+                    },
+                    "group_008": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.mint }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Lactic Acid",
+                      "blocks": {
+                        "text_005": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>AHA · 02</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_006": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>La</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_007": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Lactic Acid</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_005",
+                        "text_006",
+                        "text_007"
+                      ]
+                    },
+                    "group_012": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.sage }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Malic Acid",
+                      "blocks": {
+                        "text_009": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>AHA · 03</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_010": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Ma</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_011": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Malic Acid</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_009",
+                        "text_010",
+                        "text_011"
+                      ]
+                    },
+                    "group_016": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.foreground }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Salicylic Acid",
+                      "blocks": {
+                        "text_013": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>BHA · 04</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.accent_light }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_014": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Sa</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_015": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Salicylic Acid</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_013",
+                        "text_014",
+                        "text_015"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_004",
+                    "group_008",
+                    "group_012",
+                    "group_016"
+                  ]
+                },
+                "group_093": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 12
+                  },
+                  "name": "Botanicals + hydrator",
+                  "blocks": {
+                    "group_020": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.mist }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Prickly Pear",
+                      "blocks": {
+                        "text_017": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Botanical · 05</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_018": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Pp</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_019": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Prickly Pear</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_017",
+                        "text_018",
+                        "text_019"
+                      ]
+                    },
+                    "group_024": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.mint }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Eucalyptus",
+                      "blocks": {
+                        "text_021": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Botanical · 06</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_022": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Eu</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_023": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Eucalyptus</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_021",
+                        "text_022",
+                        "text_023"
+                      ]
+                    },
+                    "group_028": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 4,
+                        "background_color": "{{ settings.color_palette.sage }}",
+                        "border_radius": 16,
+                        "height": "fill",
+                        "padding-block-start": 20,
+                        "padding-block-end": 20,
+                        "padding-inline-start": 20,
+                        "padding-inline-end": 20
+                      },
+                      "name": "Glycerin",
+                      "blocks": {
+                        "text_025": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Hydrator · 07</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_026": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Gy</p>",
+                            "type_preset": "h1"
+                          },
+                          "name": "Symbol",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_027": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Glycerin</p>",
+                            "type_preset": "h5"
+                          },
+                          "name": "Name",
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_025",
+                        "text_026",
+                        "text_027"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_020",
+                    "group_024",
+                    "group_028"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_092",
+                "group_093"
+              ]
+            }
+          },
+          "block_order": [
+            "image_091",
+            "group_094"
+          ]
+        },
+        "group_099": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "width": "custom",
+            "custom_width": 100,
+            "background_color": "{{ settings.color_palette.mist }}",
+            "border_radius": 16,
+            "padding-block-start": 8,
+            "padding-block-end": 8,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "name": "INCI panel",
+          "blocks": {
+            "accordion_098": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "type_preset": "h5"
+              },
+              "name": "INCI",
+              "blocks": {
+                "accordion_row_097": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Full ingredient list",
+                    "open_by_default": true
+                  },
+                  "name": "Full ingredient list",
+                  "blocks": {
+                    "text_096": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ul><li><strong>Glycolic Acid</strong> (AHA): Loosens the bonds that hold dull, dead surface skin in place so it lifts away with a quick massage.</li><li><strong>Lactic Acid</strong> (AHA): A gentle exfoliating acid that also helps skin hold on to moisture.</li><li><strong>Malic Acid</strong> (AHA): Rounds out the acid blend to help smooth rough, uneven texture.</li><li><strong>Salicylic Acid</strong> (BHA): Works on thicker, built-up spots like heels and the balls of the feet.</li><li><strong>Prickly Pear</strong> (Botanical): A plant extract that leaves skin feeling soft and comforted.</li><li><strong>Eucalyptus</strong> (Botanical): Adds a fresh, clean feel to every use.</li><li><strong>Glycerin</strong> (Hydrator): Draws in moisture so feet feel soft, not stripped.</li></ul><p><strong>Full ingredient list:</strong> Water (Aqua), Alcohol Denat., Glycolic Acid, Glycerin, Carbomer, Propanediol, PEG-60 Hydrogenated Castor Oil, Cetrimonium Chloride, Lactic Acid, Malic Acid, Salicylic Acid, Phenoxyethanol, Caprylyl Glycol, Opuntia Ficus-Indica Stem Extract, Eucalyptus Globulus Leaf Extract, Citric Acid, Sodium Benzoate, Potassium Sorbate, Fragrance (Parfum), D-Limonene, Benzyl Benzoate. [Confirm against current label]</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_096"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_097"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion_098"
+          ]
+        }
+      },
+      "block_order": [
+        "custom_liquid_086",
+        "group_090",
+        "group_095",
+        "group_099"
+      ]
+    },
+    "routine": {
+      "type": "section",
+      "name": "Routine",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.mint }}"
+      },
+      "blocks": {
+        "group_103": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_100": {
+              "type": "text",
+              "settings": {
+                "text": "<p>The routine</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_101": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>As easy as 1, 2, 3, 4</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_102": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Pair Platinum Peel with the rest of the line for a full at-home pedicure.</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_100",
+            "text_101",
+            "text_102"
+          ]
+        },
+        "group_120": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 16,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Routine",
+          "blocks": {
+            "group_107": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "1 Platinum Peel",
+              "blocks": {
+                "image_104": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Platinum Peel image",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_105": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>1 · Platinum Peel</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_106": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Spray, wait a few seconds, then massage as dead skin lifts away.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_104",
+                "text_105",
+                "text_106"
+              ]
+            },
+            "group_111": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "2 Luxury Foot File",
+              "blocks": {
+                "image_108": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Luxury Foot File image",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_109": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>2 · Luxury Foot File</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_110": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Smooth any remaining rough spots with the dual-sided file.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_108",
+                "text_109",
+                "text_110"
+              ]
+            },
+            "group_115": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "3 Skin Softening Oil",
+              "blocks": {
+                "image_112": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Skin Softening Oil image",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_113": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>3 · Skin Softening Oil</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_114": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Rinse, pat dry and lock in softness.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_112",
+                "text_113",
+                "text_114"
+              ]
+            },
+            "group_119": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "height": "fill",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}"
+              },
+              "name": "4 Cuticle Oil Pen",
+              "blocks": {
+                "image_116": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "square",
+                    "border_radius": 12
+                  },
+                  "name": "Cuticle Oil Pen image",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_117": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>4 · Cuticle Oil Pen</p>",
+                    "type_preset": "h5",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_118": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Finish with soft, conditioned cuticles.</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "image_116",
+                "text_117",
+                "text_118"
+              ]
+            }
+          },
+          "block_order": [
+            "group_107",
+            "group_111",
+            "group_115",
+            "group_119"
+          ]
+        },
+        "text_121": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use Platinum Peel twice a week to start, then once a week to maintain.</p>",
+            "type_preset": "custom",
+            "font_size": "0.875rem",
+            "width": "100%",
+            "alignment": "center",
+            "text_color": "{{ settings.color_palette.color1 }}"
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "group_103",
+        "group_120",
+        "text_121"
+      ]
+    },
+    "compare": {
+      "type": "section",
+      "name": "Compare",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "group_124": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_122": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Compare</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_123": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Why wait a week for soft feet?</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_122",
+            "text_123"
+          ]
+        },
+        "group_174": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 0,
+            "width": "custom",
+            "custom_width": 88,
+            "width_mobile": "fill"
+          },
+          "name": "Comparison table",
+          "blocks": {
+            "group_133": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Feature / Platinum Peel / Sock peels / P",
+              "blocks": {
+                "group_126": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_125": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Feature</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_125"
+                  ]
+                },
+                "group_128": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_127": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Platinum Peel</p>",
+                        "type_preset": "h6",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.brand }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_127"
+                  ]
+                },
+                "group_130": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_129": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Sock peels</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_129"
+                  ]
+                },
+                "group_132": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_131": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Pumice + scrubs</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_131"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_126",
+                "group_128",
+                "group_130",
+                "group_132"
+              ]
+            },
+            "divider_134": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.color2 }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_143": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Time / About 2 minutes / Days of waiting",
+              "blocks": {
+                "group_136": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_135": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Time</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_135"
+                  ]
+                },
+                "group_138": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_137": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>About 2 minutes</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.brand }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_137"
+                  ]
+                },
+                "group_140": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_139": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Days of waiting and peeling</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_139"
+                  ]
+                },
+                "group_142": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_141": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Long scrubbing sessions</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_141"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_136",
+                "group_138",
+                "group_140",
+                "group_142"
+              ]
+            },
+            "divider_144": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.color2 }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_153": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Mess / No booties or masks / Plastic soc",
+              "blocks": {
+                "group_146": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_145": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Mess</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_145"
+                  ]
+                },
+                "group_148": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_147": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>No booties or masks</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.brand }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_147"
+                  ]
+                },
+                "group_150": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_149": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Plastic socks, shedding for days</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_149"
+                  ]
+                },
+                "group_152": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_151": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Dust and buildup</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_151"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_146",
+                "group_148",
+                "group_150",
+                "group_152"
+              ]
+            },
+            "divider_154": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.color2 }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_163": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Effort / Spray, massage, file, rinse / W",
+              "blocks": {
+                "group_156": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_155": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Effort</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_155"
+                  ]
+                },
+                "group_158": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_157": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Spray, massage, file, rinse</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.brand }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_157"
+                  ]
+                },
+                "group_160": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_159": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Wear, wait, wait some more</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_159"
+                  ]
+                },
+                "group_162": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_161": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Lots of elbow grease</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_161"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_156",
+                "group_158",
+                "group_160",
+                "group_162"
+              ]
+            },
+            "divider_164": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.color2 }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_173": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Upkeep / Twice a week, then weekly / Rep",
+              "blocks": {
+                "group_166": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_165": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Upkeep</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_165"
+                  ]
+                },
+                "group_168": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_167": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Twice a week, then weekly</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.brand }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_167"
+                  ]
+                },
+                "group_170": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_169": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Repeat every few weeks</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_169"
+                  ]
+                },
+                "group_172": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_171": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Constant</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_171"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_166",
+                "group_168",
+                "group_170",
+                "group_172"
+              ]
+            }
+          },
+          "block_order": [
+            "group_133",
+            "divider_134",
+            "group_143",
+            "divider_144",
+            "group_153",
+            "divider_154",
+            "group_163",
+            "divider_164",
+            "group_173"
+          ]
+        }
+      },
+      "block_order": [
+        "group_124",
+        "group_174"
+      ]
+    },
+    "faq": {
+      "type": "section",
+      "name": "FAQ",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 28,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.mist }}"
+      },
+      "blocks": {
+        "group_177": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_175": {
+              "type": "text",
+              "settings": {
+                "text": "<p>FAQ</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_176": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Your questions, answered</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_175",
+            "text_176"
+          ]
+        },
+        "group_189": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "width": "custom",
+            "custom_width": 64,
+            "width_mobile": "fill"
+          },
+          "name": "FAQ column",
+          "blocks": {
+            "accordion_188": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "type_preset": "h5"
+              },
+              "name": "FAQ",
+              "blocks": {
+                "accordion_row_179": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How does Platinum Peel work so fast?",
+                    "open_by_default": true
+                  },
+                  "name": "How does Platinum Peel work so fast?",
+                  "blocks": {
+                    "text_178": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>It uses a blend of four exfoliating acids, glycolic, lactic, malic and salicylic, that loosen the bonds holding dead surface skin in place, so it lifts away with a quick massage.</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_178"
+                  ]
+                },
+                "accordion_row_181": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How is this different from a sock peel?",
+                    "open_by_default": false
+                  },
+                  "name": "How is this different from a sock peel?",
+                  "blocks": {
+                    "text_180": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Sock peels soak your feet for an hour, then you shed skin for days. Platinum Peel works in one short session, with no booties and no waiting.</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_180"
+                  ]
+                },
+                "accordion_row_183": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How often should I use it?",
+                    "open_by_default": false
+                  },
+                  "name": "How often should I use it?",
+                  "blocks": {
+                    "text_182": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Twice a week to start, then once a week to keep feet smooth.</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_182"
+                  ]
+                },
+                "accordion_row_185": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Can I use it on sensitive skin?",
+                    "open_by_default": false
+                  },
+                  "name": "Can I use it on sensitive skin?",
+                  "blocks": {
+                    "text_184": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>[Confirm with the product label: patch-test guidance, and avoid broken or irritated skin.]</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_184"
+                  ]
+                },
+                "accordion_row_187": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "What should I use after?",
+                    "open_by_default": false
+                  },
+                  "name": "What should I use after?",
+                  "blocks": {
+                    "text_186": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Follow with Skin Softening Oil to lock in softness, and the Cuticle Oil Pen for a finished pedicure.</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_186"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_179",
+                "accordion_row_181",
+                "accordion_row_183",
+                "accordion_row_185",
+                "accordion_row_187"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion_188"
+          ]
+        }
+      },
+      "block_order": [
+        "group_177",
+        "group_189"
+      ]
+    },
+    "cta": {
+      "type": "section",
+      "name": "Call to action",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 18,
+        "padding-block-start": 72,
+        "padding-block-end": 72,
+        "background_color": "{{ settings.color_palette.brand }}"
+      },
+      "blocks": {
+        "text_190": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Ready for soft, smooth feet?</h2>",
+            "type_preset": "h2",
+            "width": "100%",
+            "alignment": "center"
+          },
+          "name": "Heading",
+          "blocks": {},
+          "block_order": []
+        },
+        "text_191": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Salon-level results at home, in about two minutes.</p>",
+            "type_preset": "rte",
+            "width": "100%",
+            "alignment": "center"
+          },
+          "name": "Body",
+          "blocks": {},
+          "block_order": []
+        },
+        "button_192": {
+          "type": "button",
+          "settings": {
+            "label": "Shop Platinum Peel",
+            "link": "shopify://collections/all",
+            "style_class": "button-custom",
+            "custom_button_background": "{{ settings.color_palette.background }}",
+            "custom_button_text": "{{ settings.color_palette.brand }}",
+            "custom_button_border": "{{ settings.color_palette.background }}"
+          },
+          "name": "Shop Platinum Peel",
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "text_190",
+        "text_191",
+        "button_192"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "benefits",
+    "problem",
+    "how",
+    "ingredients",
+    "routine",
+    "compare",
+    "faq",
+    "cta"
+  ]
+}

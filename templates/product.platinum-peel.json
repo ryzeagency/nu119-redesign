@@ -1,0 +1,2517 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "promo": {
+      "type": "section",
+      "name": "Promo bar",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "padding-block-start": 12,
+        "padding-block-end": 12,
+        "background_color": "{{ settings.color_palette.mint }}"
+      },
+      "blocks": {
+        "text_063": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>[PROMO LINE — e.g. Order by [DATE] for [XX]% off + free gifts]</strong></p>",
+            "type_preset": "paragraph",
+            "width": "100%",
+            "alignment": "center",
+            "text_color": "{{ settings.color_palette.brand }}"
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "text_063"
+      ]
+    },
+    "main": {
+      "type": "product-information",
+      "name": "Product information",
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "gap": 48,
+        "enable_sticky_add_to_cart": true,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 32,
+        "padding-block-end": 72
+      },
+      "blocks": {
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "one",
+            "image_gap": 8,
+            "slideshow_controls_style": "thumbnails",
+            "slideshow_mobile_controls_style": "dots",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 72,
+            "thumbnail_radius": 12,
+            "aspect_ratio": "1",
+            "media_fit": "cover",
+            "media_radius": 20,
+            "extend_media": false
+          },
+          "static": true,
+          "blocks": {},
+          "block_order": []
+        },
+        "product-details": {
+          "type": "_product-details",
+          "settings": {
+            "gap": 18,
+            "sticky_details_desktop": false,
+            "padding-block-start": 8,
+            "padding-block-end": 24
+          },
+          "static": true,
+          "blocks": {
+            "review_001": {
+              "type": "review",
+              "settings": {
+                "stars_style": "shaded",
+                "show_number": true,
+                "text_color": "{{ settings.color_palette.star }}"
+              },
+              "name": "Review stars",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_005": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 6
+              },
+              "name": "Header",
+              "blocks": {
+                "text_002": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h1>{{ closest.product.title }}</h1>",
+                    "type_preset": "h2",
+                    "width": "100%"
+                  },
+                  "name": "Product title",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_003": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>with Glycolic, Lactic, Malic + Salicylic Acids</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Subtitle",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_004": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[SIZE mL / X Fl. Oz.]</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Size",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_002",
+                "text_003",
+                "text_004"
+              ]
+            },
+            "price_006": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": true,
+                "type_preset": "h4"
+              },
+              "name": "Price",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_019": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 10
+              },
+              "name": "Benefits",
+              "blocks": {
+                "group_009": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 10
+                  },
+                  "name": "Lifts away the look of dry, rough skin a",
+                  "blocks": {
+                    "icon_007": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "check_box",
+                        "icon_color": "{{ settings.color_palette.brand }}",
+                        "width": 20
+                      },
+                      "name": "Icon: check_box",
+                      "blocks": {},
+                      "block_order": []
+                    },
+                    "text_008": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Lifts away the look of dry, rough skin and calluses in under 2 minutes</p>",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "icon_007",
+                    "text_008"
+                  ]
+                },
+                "group_012": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 10
+                  },
+                  "name": "No booties, no masks, no days of waiting",
+                  "blocks": {
+                    "icon_010": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "check_box",
+                        "icon_color": "{{ settings.color_palette.brand }}",
+                        "width": 20
+                      },
+                      "name": "Icon: check_box",
+                      "blocks": {},
+                      "block_order": []
+                    },
+                    "text_011": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>No booties, no masks, no days of waiting to peel</p>",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "icon_010",
+                    "text_011"
+                  ]
+                },
+                "group_015": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 10
+                  },
+                  "name": "Multi-acid blend loosens dull, dead surf",
+                  "blocks": {
+                    "icon_013": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "check_box",
+                        "icon_color": "{{ settings.color_palette.brand }}",
+                        "width": 20
+                      },
+                      "name": "Icon: check_box",
+                      "blocks": {},
+                      "block_order": []
+                    },
+                    "text_014": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Multi-acid blend loosens dull, dead surface skin without harsh scrubbing</p>",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "icon_013",
+                    "text_014"
+                  ]
+                },
+                "group_018": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 10
+                  },
+                  "name": "Salon-level pedicure feel, at home",
+                  "blocks": {
+                    "icon_016": {
+                      "type": "icon",
+                      "settings": {
+                        "icon": "check_box",
+                        "icon_color": "{{ settings.color_palette.brand }}",
+                        "width": 20
+                      },
+                      "name": "Icon: check_box",
+                      "blocks": {},
+                      "block_order": []
+                    },
+                    "text_017": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Salon-level pedicure feel, at home</p>",
+                        "type_preset": "paragraph"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "icon_016",
+                    "text_017"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_009",
+                "group_012",
+                "group_015",
+                "group_018"
+              ]
+            },
+            "divider_020": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.color2 }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "text_021": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Select purchase option</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.foreground }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "variant_picker_022": {
+              "type": "variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": false
+              },
+              "name": "Purchase option (variants)",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_037": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 10,
+                "background_color": "{{ settings.color_palette.mint }}",
+                "border_radius": 16,
+                "padding-block-start": 16,
+                "padding-block-end": 16,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "name": "Free gifts",
+              "blocks": {
+                "text_023": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Free gifts with your 3-month supply</p>",
+                    "type_preset": "h6",
+                    "text_color": "{{ settings.color_palette.brand }}"
+                  },
+                  "name": "Eyebrow",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "group_036": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 8
+                  },
+                  "name": "Gifts",
+                  "blocks": {
+                    "group_026": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 2,
+                        "width": "fill",
+                        "background_color": "{{ settings.color_palette.background }}",
+                        "border_radius": 12,
+                        "padding-block-start": 10,
+                        "padding-block-end": 10,
+                        "padding-inline-start": 10,
+                        "padding-inline-end": 10,
+                        "horizontal_alignment_flex_direction_column": "center"
+                      },
+                      "name": "Luxury Foot File",
+                      "blocks": {
+                        "text_024": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>FREE [$XX]</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_025": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Luxury Foot File</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_024",
+                        "text_025"
+                      ]
+                    },
+                    "group_029": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 2,
+                        "width": "fill",
+                        "background_color": "{{ settings.color_palette.background }}",
+                        "border_radius": 12,
+                        "padding-block-start": 10,
+                        "padding-block-end": 10,
+                        "padding-inline-start": 10,
+                        "padding-inline-end": 10,
+                        "horizontal_alignment_flex_direction_column": "center"
+                      },
+                      "name": "Sodium Soak",
+                      "blocks": {
+                        "text_027": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>FREE [$XX]</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_028": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Sodium Soak</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_027",
+                        "text_028"
+                      ]
+                    },
+                    "group_032": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 2,
+                        "width": "fill",
+                        "background_color": "{{ settings.color_palette.background }}",
+                        "border_radius": 12,
+                        "padding-block-start": 10,
+                        "padding-block-end": 10,
+                        "padding-inline-start": 10,
+                        "padding-inline-end": 10,
+                        "horizontal_alignment_flex_direction_column": "center"
+                      },
+                      "name": "Cuticle Oil Pen",
+                      "blocks": {
+                        "text_030": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>FREE [$XX]</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_031": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Cuticle Oil Pen</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_030",
+                        "text_031"
+                      ]
+                    },
+                    "group_035": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "column",
+                        "gap": 2,
+                        "width": "fill",
+                        "background_color": "{{ settings.color_palette.background }}",
+                        "border_radius": 12,
+                        "padding-block-start": 10,
+                        "padding-block-end": 10,
+                        "padding-inline-start": 10,
+                        "padding-inline-end": 10,
+                        "horizontal_alignment_flex_direction_column": "center"
+                      },
+                      "name": "Shipping",
+                      "blocks": {
+                        "text_033": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>FREE</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.brand }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_034": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Shipping</p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "text_033",
+                        "text_034"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_026",
+                    "group_029",
+                    "group_032",
+                    "group_035"
+                  ]
+                }
+              },
+              "block_order": [
+                "text_023",
+                "group_036"
+              ]
+            },
+            "buy_buttons_038": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": true,
+                "show_pickup_availability": false
+              },
+              "name": "Buy buttons",
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "settings": {
+                    "input_style": "custom",
+                    "input_border_color": "{{ settings.color_palette.color2 }}",
+                    "border_radius": 32
+                  },
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "settings": {},
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": []
+            },
+            "group_053": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.mist }}",
+                "border_radius": 16,
+                "padding-block-start": 16,
+                "padding-block-end": 16,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "name": "Trust badges",
+              "blocks": {
+                "group_045": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 12
+                  },
+                  "name": "Trust row 1",
+                  "blocks": {
+                    "group_041": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": false,
+                        "gap": 8,
+                        "width": "fill"
+                      },
+                      "name": "2-Minute Treatment",
+                      "blocks": {
+                        "icon_039": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "stopwatch",
+                            "icon_color": "{{ settings.color_palette.brand }}",
+                            "width": 22
+                          },
+                          "name": "Icon: stopwatch",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_040": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>2-Minute Treatment</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "icon_039",
+                        "text_040"
+                      ]
+                    },
+                    "group_044": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": false,
+                        "gap": 8,
+                        "width": "fill"
+                      },
+                      "name": "Salon-Level Results",
+                      "blocks": {
+                        "icon_042": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "star",
+                            "icon_color": "{{ settings.color_palette.brand }}",
+                            "width": 22
+                          },
+                          "name": "Icon: star",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_043": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>Salon-Level Results</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "icon_042",
+                        "text_043"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_041",
+                    "group_044"
+                  ]
+                },
+                "group_052": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "gap": 12
+                  },
+                  "name": "Trust row 2",
+                  "blocks": {
+                    "group_048": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": false,
+                        "gap": 8,
+                        "width": "fill"
+                      },
+                      "name": "[Cruelty Free?]",
+                      "blocks": {
+                        "icon_046": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "heart",
+                            "icon_color": "{{ settings.color_palette.brand }}",
+                            "width": 22
+                          },
+                          "name": "Icon: heart",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_047": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>[Cruelty Free?]</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "icon_046",
+                        "text_047"
+                      ]
+                    },
+                    "group_051": {
+                      "type": "group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": false,
+                        "gap": 8,
+                        "width": "fill"
+                      },
+                      "name": "[Free Returns?]",
+                      "blocks": {
+                        "icon_049": {
+                          "type": "icon",
+                          "settings": {
+                            "icon": "return",
+                            "icon_color": "{{ settings.color_palette.brand }}",
+                            "width": 22
+                          },
+                          "name": "Icon: return",
+                          "blocks": {},
+                          "block_order": []
+                        },
+                        "text_050": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p><strong>[Free Returns?]</strong></p>",
+                            "type_preset": "custom",
+                            "font_size": "0.875rem",
+                            "text_color": "{{ settings.color_palette.foreground }}"
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "icon_049",
+                        "text_050"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_048",
+                    "group_051"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_045",
+                "group_052"
+              ]
+            },
+            "accordion_062": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "type_preset": "h5"
+              },
+              "name": "Product info",
+              "blocks": {
+                "accordion_row_055": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Why Platinum Peel",
+                    "open_by_default": true
+                  },
+                  "name": "Why Platinum Peel",
+                  "blocks": {
+                    "text_054": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Most foot peels take days and a lot of patience. Platinum Peel is the quick reset: smoother-feeling feet in one session, without the mess, the wait, or over-the-top abrasion.</p><ul><li><strong>Fast:</strong> lifts away the look of dry, rough buildup in under 2 minutes.</li><li><strong>Multi-acid:</strong> glycolic, lactic, malic and salicylic acids loosen dull, dead surface skin.</li><li><strong>No harsh scrubbing:</strong> spray, wait, massage, file, rinse.</li><li><strong>Easy upkeep:</strong> twice a week to start, then weekly.</li></ul>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_054"
+                  ]
+                },
+                "accordion_row_057": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How To Use",
+                    "open_by_default": false
+                  },
+                  "name": "How To Use",
+                  "blocks": {
+                    "text_056": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ol><li><strong>Spray.</strong> Start with clean, dry feet and mist Platinum Peel over rough areas.</li><li><strong>Wait.</strong> Give it a few seconds to work. Don’t touch.</li><li><strong>Massage.</strong> Rub gently and watch dry, dead skin start to roll away.</li><li><strong>File.</strong> Smooth what’s left with the Luxury Foot File.</li><li><strong>Rinse.</strong> Rinse, pat dry, and follow with Sodium Boost Oil for a soft-sock feel.</li></ol><p>Use twice a week to start, then weekly to maintain.</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_056"
+                  ]
+                },
+                "accordion_row_059": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Ingredients",
+                    "open_by_default": false
+                  },
+                  "name": "Ingredients",
+                  "blocks": {
+                    "text_058": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>[Formulated without: list]</p><ul><li><strong>Glycolic + Lactic Acid:</strong> AHAs that help loosen the bonds holding dull, dead surface skin in place.</li><li><strong>Malic + Salicylic Acid:</strong> Round out the multi-acid blend to help clear rough, built-up texture.</li><li><strong>Prickly Pear + Eucalyptus:</strong> Botanical extracts for a fresh, comfort-first finish.</li><li><strong>Glycerin:</strong> Draws in moisture so feet feel soft, not stripped.</li></ul><p><strong>Full ingredients:</strong> Water (Aqua), Alcohol Denat., Glycolic Acid, Glycerin, Carbomer, Propanediol, PEG-60 Hydrogenated Castor Oil, Cetrimonium Chloride, Lactic Acid, Malic Acid, Salicylic Acid, Phenoxyethanol, Caprylyl Glycol, Opuntia Ficus-Indica Stem Extract, Eucalyptus Globulus Leaf Extract, Citric Acid, Sodium Benzoate, Potassium Sorbate, Fragrance (Parfum), D-Limonene, Benzyl Benzoate. [Confirm against current label]</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_058"
+                  ]
+                },
+                "accordion_row_061": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "FAQ",
+                    "open_by_default": false
+                  },
+                  "name": "FAQ",
+                  "blocks": {
+                    "text_060": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>How fast does it work?</strong><br>Platinum Peel lifts away the look of dry, rough skin and calluses in under 2 minutes. Spray, wait a few seconds, massage, file and rinse.</p><p><strong>How is this different from sock-style foot peels?</strong><br>Sock peels take days and leave you shedding skin for a week. Platinum Peel works in one quick session, with no booties, no mess and no waiting.</p><p><strong>How often should I use it?</strong><br>Use twice a week to start, then once a week to maintain smooth, soft feet.</p><p><strong>What should I use after?</strong><br>Follow with Sodium Boost Oil, applied directly to skin, for an extra-soft finish. The Luxury Foot File helps smooth any remaining buildup.</p><p><strong>Can I use it on sensitive or broken skin?</strong><br>[CONFIRM WITH LABEL / COMPLIANCE — usage cautions for acid exfoliant]</p>",
+                        "type_preset": "rte",
+                        "text_color": "{{ settings.color_palette.color1 }}"
+                      },
+                      "name": "Answer",
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_060"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_055",
+                "accordion_row_057",
+                "accordion_row_059",
+                "accordion_row_061"
+              ]
+            }
+          },
+          "block_order": [
+            "review_001",
+            "group_005",
+            "price_006",
+            "group_019",
+            "divider_020",
+            "text_021",
+            "variant_picker_022",
+            "group_037",
+            "buy_buttons_038",
+            "group_053",
+            "accordion_062"
+          ]
+        }
+      },
+      "block_order": []
+    },
+    "comparison": {
+      "type": "section",
+      "name": "Comparison",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.brand }}"
+      },
+      "blocks": {
+        "group_066": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_064": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>The 2-minute foot peel</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_065": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Why wait days for soft feet?</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_064",
+            "text_065"
+          ]
+        },
+        "group_116": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 0,
+            "width": "custom",
+            "custom_width": 88,
+            "width_mobile": "fill"
+          },
+          "name": "Comparison table",
+          "blocks": {
+            "group_075": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Feature / Platinum Peel / Sock-style pee",
+              "blocks": {
+                "group_068": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_067": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Feature</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_067"
+                  ]
+                },
+                "group_070": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_069": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Platinum Peel</p>",
+                        "type_preset": "h6",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.accent_light }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_069"
+                  ]
+                },
+                "group_072": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_071": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Sock-style peels</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_071"
+                  ]
+                },
+                "group_074": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_073": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Pumice & scrubs</p>",
+                        "type_preset": "h6",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_073"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_068",
+                "group_070",
+                "group_072",
+                "group_074"
+              ]
+            },
+            "divider_076": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.brand_dark }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_085": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Time to smooth feet / Under 2 minutes / ",
+              "blocks": {
+                "group_078": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_077": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Time to smooth feet</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_077"
+                  ]
+                },
+                "group_080": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_079": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Under 2 minutes</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.accent_light }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_079"
+                  ]
+                },
+                "group_082": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_081": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Days of peeling</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_081"
+                  ]
+                },
+                "group_084": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_083": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Long sessions</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_083"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_078",
+                "group_080",
+                "group_082",
+                "group_084"
+              ]
+            },
+            "divider_086": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.brand_dark }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_095": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Mess / No booties or masks / Plastic soc",
+              "blocks": {
+                "group_088": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_087": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Mess</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_087"
+                  ]
+                },
+                "group_090": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_089": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>No booties or masks</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.accent_light }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_089"
+                  ]
+                },
+                "group_092": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_091": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Plastic socks, shedding</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_091"
+                  ]
+                },
+                "group_094": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_093": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Dust and buildup</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_093"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_088",
+                "group_090",
+                "group_092",
+                "group_094"
+              ]
+            },
+            "divider_096": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.brand_dark }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_105": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Effort / Spray, massage, file / Wait and",
+              "blocks": {
+                "group_098": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_097": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Effort</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_097"
+                  ]
+                },
+                "group_100": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_099": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Spray, massage, file</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.accent_light }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_099"
+                  ]
+                },
+                "group_102": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_101": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Wait and wait</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_101"
+                  ]
+                },
+                "group_104": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_103": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Heavy scrubbing</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_103"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_098",
+                "group_100",
+                "group_102",
+                "group_104"
+              ]
+            },
+            "divider_106": {
+              "type": "_divider",
+              "settings": {
+                "thickness": 1,
+                "divider_color": "{{ settings.color_palette.brand_dark }}"
+              },
+              "blocks": {},
+              "block_order": []
+            },
+            "group_115": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 16,
+                "vertical_alignment": "flex-start",
+                "padding-block-start": 14,
+                "padding-block-end": 14
+              },
+              "name": "Feel after / Soft and refreshed / Patchy",
+              "blocks": {
+                "group_108": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_107": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Feel after</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_107"
+                  ]
+                },
+                "group_110": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_109": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Soft and refreshed</strong></p>",
+                        "type_preset": "paragraph",
+                        "width": "100%",
+                        "text_color": "{{ settings.color_palette.accent_light }}"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_109"
+                  ]
+                },
+                "group_112": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_111": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Patchy while peeling</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_111"
+                  ]
+                },
+                "group_114": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "width": "fill"
+                  },
+                  "name": "Cell",
+                  "blocks": {
+                    "text_113": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Can feel raw</p>",
+                        "type_preset": "paragraph",
+                        "width": "100%"
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    }
+                  },
+                  "block_order": [
+                    "text_113"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_108",
+                "group_110",
+                "group_112",
+                "group_114"
+              ]
+            }
+          },
+          "block_order": [
+            "group_075",
+            "divider_076",
+            "group_085",
+            "divider_086",
+            "group_095",
+            "divider_096",
+            "group_105",
+            "divider_106",
+            "group_115"
+          ]
+        }
+      },
+      "block_order": [
+        "group_066",
+        "group_116"
+      ]
+    },
+    "ugc": {
+      "type": "section",
+      "name": "See it in action",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.background }}"
+      },
+      "blocks": {
+        "group_119": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 10,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_117": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>See it in action</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_118": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Real feet, real results, in under 2 minutes.</p>",
+                "type_preset": "rte",
+                "width": "100%",
+                "alignment": "center",
+                "max_width": "narrow",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Subheading",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_117",
+            "text_118"
+          ]
+        },
+        "group_124": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 20,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Videos",
+          "blocks": {
+            "video_120": {
+              "type": "video",
+              "settings": {
+                "source": "uploaded",
+                "video_autoplay": false,
+                "video_loop": true,
+                "border_radius": 16
+              },
+              "name": "UGC video 1",
+              "blocks": {},
+              "block_order": []
+            },
+            "video_121": {
+              "type": "video",
+              "settings": {
+                "source": "uploaded",
+                "video_autoplay": false,
+                "video_loop": true,
+                "border_radius": 16
+              },
+              "name": "UGC video 2",
+              "blocks": {},
+              "block_order": []
+            },
+            "video_122": {
+              "type": "video",
+              "settings": {
+                "source": "uploaded",
+                "video_autoplay": false,
+                "video_loop": true,
+                "border_radius": 16
+              },
+              "name": "UGC video 3",
+              "blocks": {},
+              "block_order": []
+            },
+            "video_123": {
+              "type": "video",
+              "settings": {
+                "source": "uploaded",
+                "video_autoplay": false,
+                "video_loop": true,
+                "border_radius": 16
+              },
+              "name": "UGC video 4",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "video_120",
+            "video_121",
+            "video_122",
+            "video_123"
+          ]
+        }
+      },
+      "block_order": [
+        "group_119",
+        "group_124"
+      ]
+    },
+    "reviews": {
+      "type": "section",
+      "name": "Reviews",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "background_color": "{{ settings.color_palette.mist }}"
+      },
+      "blocks": {
+        "custom_liquid_125": {
+          "type": "custom-liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"reviews\" style=\"scroll-margin-top:120px;height:0;margin-block-end:-32px\"></div>"
+          },
+          "name": "Anchor #reviews",
+          "blocks": {},
+          "block_order": []
+        },
+        "group_130": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 8,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "name": "Header",
+          "blocks": {
+            "text_126": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Loved by [XX,000]+ happy feet</h2>",
+                "type_preset": "h2",
+                "width": "100%",
+                "alignment": "center"
+              },
+              "name": "Heading",
+              "blocks": {},
+              "block_order": []
+            },
+            "group_129": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 8,
+                "horizontal_alignment": "center"
+              },
+              "name": "Rating",
+              "blocks": {
+                "text_127": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_128": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[4.X] out of 5</strong> · [X,XXX] reviews</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Rating text",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_127",
+                "text_128"
+              ]
+            }
+          },
+          "block_order": [
+            "text_126",
+            "group_129"
+          ]
+        },
+        "group_161": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 20,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Reviews row 1",
+          "blocks": {
+            "group_135": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_131": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_132": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_133": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_134": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_131",
+                "text_132",
+                "text_133",
+                "text_134"
+              ]
+            },
+            "group_140": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_136": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_137": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_138": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_139": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_136",
+                "text_137",
+                "text_138",
+                "text_139"
+              ]
+            },
+            "group_145": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_141": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_142": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_143": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_144": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_141",
+                "text_142",
+                "text_143",
+                "text_144"
+              ]
+            }
+          },
+          "block_order": [
+            "group_135",
+            "group_140",
+            "group_145"
+          ]
+        },
+        "group_162": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 20,
+            "vertical_alignment": "flex-start"
+          },
+          "name": "Reviews row 2",
+          "blocks": {
+            "group_150": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_146": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_147": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_148": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_149": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_146",
+                "text_147",
+                "text_148",
+                "text_149"
+              ]
+            },
+            "group_155": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_151": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_152": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_153": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_154": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_151",
+                "text_152",
+                "text_153",
+                "text_154"
+              ]
+            },
+            "group_160": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 16,
+                "height": "fill",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "name": "Review: [Name]",
+              "blocks": {
+                "text_156": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>★★★★★</p>",
+                    "type_preset": "paragraph",
+                    "text_color": "{{ settings.color_palette.star }}"
+                  },
+                  "name": "Stars",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_157": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[Review headline]</p>",
+                    "type_preset": "h4"
+                  },
+                  "name": "Headline",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_158": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>“[Customer review — pull verbatim from verified reviews]”</p>",
+                    "type_preset": "rte",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Quote",
+                  "blocks": {},
+                  "block_order": []
+                },
+                "text_159": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>[Name]</strong> · Verified Customer</p>",
+                    "type_preset": "custom",
+                    "font_size": "0.875rem",
+                    "text_color": "{{ settings.color_palette.color1 }}"
+                  },
+                  "name": "Author",
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "text_156",
+                "text_157",
+                "text_158",
+                "text_159"
+              ]
+            }
+          },
+          "block_order": [
+            "group_150",
+            "group_155",
+            "group_160"
+          ]
+        },
+        "button_163": {
+          "type": "button",
+          "settings": {
+            "label": "Read all reviews",
+            "link": "#reviews",
+            "style_class": "button-secondary"
+          },
+          "name": "Read all reviews",
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "custom_liquid_125",
+        "group_130",
+        "group_161",
+        "group_162",
+        "button_163"
+      ]
+    },
+    "bundle": {
+      "type": "featured-product-information",
+      "name": "Bundle upsell (choose Perfect Pedicure Bundle)",
+      "settings": {
+        "equal_columns": true,
+        "gap": 48,
+        "background_color": "{{ settings.color_palette.mint }}",
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "media-gallery": {
+          "type": "_featured-product-information-carousel",
+          "settings": {
+            "media_fit": "cover",
+            "media_radius": 20,
+            "extend_media": false,
+            "hide_variants": true,
+            "slideshow_controls_style": "dots"
+          },
+          "static": true,
+          "blocks": {},
+          "block_order": []
+        },
+        "product-details": {
+          "type": "_product-details",
+          "settings": {
+            "gap": 18,
+            "details_position": "center",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "static": true,
+          "blocks": {
+            "text_164": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Upgrade your routine</p>",
+                "type_preset": "h6",
+                "text_color": "{{ settings.color_palette.brand }}"
+              },
+              "name": "Eyebrow",
+              "blocks": {},
+              "block_order": []
+            },
+            "product_title_165": {
+              "type": "product-title",
+              "settings": {
+                "type_preset": "h2",
+                "width": "100%"
+              },
+              "name": "Title",
+              "blocks": {},
+              "block_order": []
+            },
+            "text_166": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Platinum Peel plus the full nu119 lineup for a complete at-home pedicure. [List included items]</p>",
+                "type_preset": "rte",
+                "text_color": "{{ settings.color_palette.color1 }}"
+              },
+              "name": "Body",
+              "blocks": {},
+              "block_order": []
+            },
+            "price_167": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": true,
+                "type_preset": "h4"
+              },
+              "name": "Price",
+              "blocks": {},
+              "block_order": []
+            },
+            "buy_buttons_168": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": true,
+                "show_pickup_availability": false
+              },
+              "name": "Buy buttons",
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "settings": {
+                    "input_style": "custom",
+                    "input_border_color": "{{ settings.color_palette.color2 }}",
+                    "border_radius": 32
+                  },
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "settings": {},
+                  "static": true,
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "text_164",
+            "product_title_165",
+            "text_166",
+            "price_167",
+            "buy_buttons_168"
+          ]
+        }
+      },
+      "block_order": []
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "name": "Complete your routine",
+      "settings": {
+        "product": "{{ closest.product }}",
+        "recommendation_type": "related",
+        "layout_type": "grid",
+        "carousel_on_mobile": true,
+        "max_products": 4,
+        "columns": 4,
+        "columns_gap": 24,
+        "rows_gap": 32,
+        "gap": 32,
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "text_169": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Complete your routine</h2>",
+            "type_preset": "h2"
+          },
+          "name": "Heading",
+          "blocks": {},
+          "block_order": []
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "settings": {
+            "product_card_gap": 6
+          },
+          "name": "Product card",
+          "static": true,
+          "blocks": {
+            "product_card_gallery_170": {
+              "type": "_product-card-gallery",
+              "settings": {
+                "image_ratio": "square",
+                "border_radius": 16
+              },
+              "name": "Media",
+              "blocks": {},
+              "block_order": []
+            },
+            "product_title_171": {
+              "type": "product-title",
+              "settings": {
+                "type_preset": "h4",
+                "width": "100%",
+                "padding-block-start": 8
+              },
+              "name": "Title",
+              "blocks": {},
+              "block_order": []
+            },
+            "price_172": {
+              "type": "price",
+              "settings": {
+                "type_preset": "paragraph"
+              },
+              "name": "Price",
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "product_card_gallery_170",
+            "product_title_171",
+            "price_172"
+          ]
+        }
+      },
+      "block_order": [
+        "text_169"
+      ]
+    }
+  },
+  "order": [
+    "promo",
+    "main",
+    "comparison",
+    "ugc",
+    "reviews",
+    "bundle",
+    "recommendations"
+  ]
+}
