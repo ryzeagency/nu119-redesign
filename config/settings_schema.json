@@ -64,7 +64,16 @@
         "id": "color_palette",
         "default": {
           "background": "#ffffff",
-          "foreground": "#000000"
+          "foreground": "#1c2421",
+          "color1": "#3a4641",
+          "color2": "#e3e8e5",
+          "brand": "#00553d",
+          "brand_dark": "#003b2a",
+          "mint": "#eef3f0",
+          "sage": "#dfe8e3",
+          "mist": "#f5f8f6",
+          "accent_light": "#9fd3bd",
+          "star": "#c98a00"
         }
       }
     ]
